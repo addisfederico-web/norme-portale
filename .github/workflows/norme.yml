@@ -1,0 +1,55 @@
+name: Aggiorna norme
+
+# Ogni giovedì riscarica il testo vigente delle norme da Normattiva e i documenti ufficiali.
+# Riscrive solo i testi cambiati e annota in dati/modifiche.csv gli articoli modificati.
+# A mano: Actions > Aggiorna norme > Run workflow (chiavi di fonti.json, vuoto = tutte).
+on:
+  schedule:
+    - cron: "27 4 * * 4"
+  workflow_dispatch:
+    inputs:
+      norme:
+        description: "Chiavi di fonti.json separate da spazio (vuoto = tutte)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: norme
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: "pip"
+      - name: Dipendenze
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q poppler-utils
+          pip install -r requirements.txt
+      - name: Scarica ed elabora
+        run: python aggiorna_norme.py ${{ inputs.norme }}
+      - name: Salva i dati
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A dati
+          if git diff --cached --quiet; then
+            echo "Nessun dato nuovo"
+            exit 0
+          fi
+          git commit -q -m "Aggiornamento norme $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git pull -q --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push -q && exit 0
+            sleep 10
+          done
+          exit 1

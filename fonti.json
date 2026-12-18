@@ -1,0 +1,23 @@
+{
+ "_nota": "Fonti per l'assistente tecnico. 'normattiva': atti statali, con l'URN di Normattiva (urn:nir:...), scaricati nel testo vigente. 'documenti': PDF o pagine ufficiali (decreti ministeriali, guide) fuori da Normattiva. 'tema' serve a raggruppare le fonti.",
+ "normattiva": {
+  "codice_civile": {"titolo": "Codice civile (R.D. 262/1942)", "urn": "urn:nir:stato:regio.decreto:1942-03-16;262", "tema": "contratti, proprietà, condominio, locazioni, vendita"},
+  "testo_unico_edilizia": {"titolo": "Testo unico dell'edilizia (D.P.R. 380/2001)", "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2001-06-06;380", "tema": "edilizia e urbanistica"},
+  "locazioni_431_1998": {"titolo": "Disciplina delle locazioni abitative (L. 431/1998)", "urn": "urn:nir:stato:legge:1998-12-09;431", "tema": "locazioni"},
+  "equo_canone_392_1978": {"titolo": "Locazioni (L. 392/1978, parti in vigore, usi diversi dall'abitativo)", "urn": "urn:nir:stato:legge:1978-07-27;392", "tema": "locazioni"},
+  "cedolare_secca_23_2011": {"titolo": "Federalismo fiscale municipale e cedolare secca (D.Lgs. 23/2011)", "urn": "urn:nir:stato:decreto.legislativo:2011-03-14;23", "tema": "tasse"},
+  "tuir": {"titolo": "Testo unico delle imposte sui redditi (D.P.R. 917/1986)", "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1986-12-22;917", "tema": "tasse, plusvalenze, detrazioni"},
+  "imposta_registro": {"titolo": "Testo unico dell'imposta di registro (D.P.R. 131/1986)", "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1986-04-26;131", "tema": "tasse"},
+  "imu_legge_160_2019": {"titolo": "Legge di bilancio 2020 (L. 160/2019), commi 738-783 sull'IMU", "urn": "urn:nir:stato:legge:2019-12-27;160", "tema": "tasse"},
+  "prestazione_energetica_192_2005": {"titolo": "Prestazione energetica degli edifici e APE (D.Lgs. 192/2005)", "urn": "urn:nir:stato:decreto.legislativo:2005-08-19;192", "tema": "energia"},
+  "catasto_superfici_138_1998": {"titolo": "Categorie catastali e calcolo della superficie (D.P.R. 138/1998)", "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1998-03-23;138", "tema": "catasto"},
+  "immobili_da_costruire_122_2005": {"titolo": "Tutela degli acquirenti di immobili da costruire (D.Lgs. 122/2005)", "urn": "urn:nir:stato:decreto.legislativo:2005-06-20;122", "tema": "compravendita"},
+  "mediatori_39_1989": {"titolo": "Disciplina dei mediatori (L. 39/1989)", "urn": "urn:nir:stato:legge:1989-02-03;39", "tema": "agenzie"},
+  "antiriciclaggio_231_2007": {"titolo": "Antiriciclaggio (D.Lgs. 231/2007)", "urn": "urn:nir:stato:decreto.legislativo:2007-11-21;231", "tema": "agenzie"},
+  "rilancio_34_2020": {"titolo": "Decreto Rilancio (D.L. 34/2020), bonus edilizi e superbonus", "urn": "urn:nir:stato:decreto.legge:2020-05-19;34", "tema": "bonus edilizi"},
+  "codice_consumo_206_2005": {"titolo": "Codice del consumo (D.Lgs. 206/2005)", "urn": "urn:nir:stato:decreto.legislativo:2005-09-06;206", "tema": "contratti con i consumatori"}
+ },
+ "documenti": {
+  "dm_canone_concordato_2017": {"titolo": "D.M. 16 gennaio 2017, criteri degli accordi territoriali e tipi di contratto (canone concordato)", "url": "https://www.mit.gov.it/nfsmitgov/files/media/normativa/2018-02/Decreto%20interministeriale%20n.%2015%20del%2016.01.2017.pdf", "tema": "locazioni"}
+ }
+}
