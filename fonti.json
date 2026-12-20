@@ -1,5 +1,5 @@
 {
- "_nota": "Fonti per l'assistente tecnico. 'normattiva': atti statali, con l'URN di Normattiva (urn:nir:...), scaricati nel testo vigente. 'documenti': PDF o pagine ufficiali (decreti ministeriali, guide) fuori da Normattiva. 'tema' serve a raggruppare le fonti.",
+ "_nota": "Fonti per l'assistente tecnico. 'normattiva': atti statali, con l'URN di Normattiva (urn:nir:...), scaricati nel testo vigente. 'gazzetta': atti fuori da Normattiva, presi dalla Gazzetta Ufficiale con data e codice redazionale (testo originale). 'eurlex': atti dell'Unione europea con il numero CELEX. 'documenti': PDF o pagine ufficiali (decreti ministeriali, guide) fuori da Normattiva. 'tema' serve a raggruppare le fonti.",
  "normattiva": {
   "codice_civile": {"titolo": "Codice civile (R.D. 262/1942)", "urn": "urn:nir:stato:regio.decreto:1942-03-16;262", "tema": "contratti, proprietà, condominio, locazioni, vendita"},
   "testo_unico_edilizia": {"titolo": "Testo unico dell'edilizia (D.P.R. 380/2001)", "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2001-06-06;380", "tema": "edilizia e urbanistica"},
@@ -59,21 +59,47 @@
   "affitti_brevi_50_2017": {"titolo": "Locazioni brevi, art. 4 (D.L. 50/2017)", "urn": "urn:nir:stato:decreto.legge:2017-04-24;50", "tema": "locazioni, affitti brevi"},
   "cin_affitti_brevi_145_2023": {"titolo": "Codice identificativo nazionale (CIN) degli affitti brevi, art. 13-ter (D.L. 145/2023)", "urn": "urn:nir:stato:decreto.legge:2023-10-18;145", "tema": "locazioni, affitti brevi"},
   "privacy_196_2003": {"titolo": "Codice della privacy (D.Lgs. 196/2003)", "urn": "urn:nir:stato:decreto.legislativo:2003-06-30;196", "tema": "privacy"},
-  "intelligenza_artificiale_132_2025": {"titolo": "Disposizioni in materia di intelligenza artificiale (L. 132/2025)", "urn": "urn:nir:stato:legge:2025-09-23;132", "tema": "IA"}
+  "intelligenza_artificiale_132_2025": {"titolo": "Disposizioni in materia di intelligenza artificiale (L. 132/2025)", "urn": "urn:nir:stato:legge:2025-09-23;132", "tema": "IA"},
+  "patente_crediti_dm_132_2024": {"titolo": "Regolamento della patente a crediti (D.M. 132/2024)", "urn": "urn:nir:ministero.lavoro.e.politiche.sociali:decreto:2024-09-18;132", "tema": "sicurezza, cantieri"}
+ },
+ "gazzetta": {
+  "ntc_2018": {"titolo": "Norme tecniche per le costruzioni (D.M. 17 gennaio 2018)", "data_gu": "2018-02-20", "codice": "18A00716", "tema": "edilizia, strutture"},
+  "requisiti_minimi_2015": {"titolo": "Requisiti minimi di prestazione energetica degli edifici (D.M. 26 giugno 2015)", "data_gu": "2015-07-15", "codice": "15A05198", "tema": "energia"},
+  "accordo_attrezzature_2012": {"titolo": "Accordo Stato-Regioni 22 febbraio 2012, abilitazione all'uso di macchine movimento terra e altre attrezzature", "data_gu": "2012-03-12", "codice": "12A02668", "tema": "sicurezza, cantieri"}
+ },
+ "eurlex": {
+  "ue_fgas_2024_573": {"titolo": "Regolamento (UE) 2024/573 sui gas fluorurati", "celex": "32024R0573", "tema": "impianti"},
+  "ue_fgas_certificazione_2015_2067": {"titolo": "Regolamento di esecuzione (UE) 2015/2067, certificazione F-gas per refrigerazione e pompe di calore", "celex": "32015R2067", "tema": "impianti"},
+  "ue_epbd_2024_1275": {"titolo": "Direttiva (UE) 2024/1275 sulla prestazione energetica nell'edilizia", "celex": "32024L1275", "tema": "energia"},
+  "ue_efficienza_energetica_2023_1791": {"titolo": "Direttiva (UE) 2023/1791 sull'efficienza energetica", "celex": "32023L1791", "tema": "energia"},
+  "ue_rinnovabili_2018_2001": {"titolo": "Direttiva (UE) 2018/2001 sulle fonti rinnovabili", "celex": "32018L2001", "tema": "energia, impianti"},
+  "ue_rinnovabili_2023_2413": {"titolo": "Direttiva (UE) 2023/2413 che modifica la direttiva sulle rinnovabili", "celex": "32023L2413", "tema": "energia, impianti"},
+  "ue_prodotti_costruzione_2024_3110": {"titolo": "Regolamento (UE) 2024/3110 sui prodotti da costruzione", "celex": "32024R3110", "tema": "edilizia, prodotti"},
+  "ue_prodotti_costruzione_305_2011": {"titolo": "Regolamento (UE) 305/2011 sui prodotti da costruzione (in vigore nel periodo transitorio)", "celex": "32011R0305", "tema": "edilizia, prodotti"},
+  "ue_ecodesign_2024_1781": {"titolo": "Regolamento (UE) 2024/1781 sulla progettazione ecocompatibile", "celex": "32024R1781", "tema": "prodotti, energia"},
+  "ue_etichettatura_energetica_2017_1369": {"titolo": "Regolamento (UE) 2017/1369 sull'etichettatura energetica", "celex": "32017R1369", "tema": "prodotti, energia"},
+  "ue_apparecchi_gas_2016_426": {"titolo": "Regolamento (UE) 2016/426 sugli apparecchi a gas", "celex": "32016R0426", "tema": "impianti"},
+  "ue_ascensori_2014_33": {"titolo": "Direttiva 2014/33/UE sugli ascensori", "celex": "32014L0033", "tema": "impianti"},
+  "ue_bassa_tensione_2014_35": {"titolo": "Direttiva 2014/35/UE sul materiale elettrico (bassa tensione)", "celex": "32014L0035", "tema": "impianti"},
+  "ue_amianto_2009_148": {"titolo": "Direttiva 2009/148/CE sulla protezione dei lavoratori dall'amianto", "celex": "32009L0148", "tema": "amianto"},
+  "ue_affitti_brevi_2024_1028": {"titolo": "Regolamento (UE) 2024/1028 sui dati delle locazioni brevi", "celex": "32024R1028", "tema": "locazioni, affitti brevi"},
+  "ue_credito_immobiliare_2014_17": {"titolo": "Direttiva 2014/17/UE sul credito ai consumatori per beni immobili", "celex": "32014L0017", "tema": "mutui"},
+  "ue_distribuzione_assicurativa_2016_97": {"titolo": "Direttiva (UE) 2016/97 sulla distribuzione assicurativa", "celex": "32016L0097", "tema": "assicurazioni"},
+  "ue_diritti_consumatori_2011_83": {"titolo": "Direttiva 2011/83/UE sui diritti dei consumatori", "celex": "32011L0083", "tema": "contratti con i consumatori"},
+  "ue_gdpr_2016_679": {"titolo": "Regolamento (UE) 2016/679, protezione dei dati personali (GDPR)", "celex": "32016R0679", "tema": "privacy"},
+  "ue_ai_act_2024_1689": {"titolo": "Regolamento (UE) 2024/1689 sull'intelligenza artificiale (AI Act)", "celex": "32024R1689", "tema": "IA"},
+  "ue_servizi_digitali_2022_2065": {"titolo": "Regolamento (UE) 2022/2065 sui servizi digitali (DSA)", "celex": "32022R2065", "tema": "piattaforme"},
+  "ue_piattaforme_imprese_2019_1150": {"titolo": "Regolamento (UE) 2019/1150 sui rapporti tra piattaforme e imprese (P2B)", "celex": "32019R1150", "tema": "piattaforme"}
  },
  "documenti": {
-  "dm_canone_concordato_2017": {"titolo": "D.M. 16 gennaio 2017, criteri degli accordi territoriali e tipi di contratto (canone concordato)", "url": "https://www.mit.gov.it/nfsmitgov/files/media/normativa/2018-02/Decreto%20interministeriale%20n.%2015%20del%2016.01.2017.pdf", "tema": "locazioni"}
+  "dm_canone_concordato_2017": {"titolo": "D.M. 16 gennaio 2017, criteri degli accordi territoriali e tipi di contratto (canone concordato)", "url": "https://www.mit.gov.it/nfsmitgov/files/media/normativa/2018-02/Decreto%20interministeriale%20n.%2015%20del%2016.01.2017.pdf", "tema": "locazioni"},
+  "albo_gestori_delibera_amianto_2004": {"titolo": "Delibera n. 1 del 30 marzo 2004 dell'Albo Gestori Ambientali, iscrizione in categoria 10 (amianto)", "url": "https://mase.gov.it/sites/default/files/archivio/allegati/alb_gest_amb/delibere/delibera_30_03_2004_01.pdf", "tema": "amianto"},
+  "acustica_dpcm_1997": {"titolo": "Requisiti acustici passivi degli edifici (D.P.C.M. 5 dicembre 1997)", "url": "https://ambiente.regione.emilia-romagna.it/it/aria-rumore-elettrosmog/normativa/norme-inquinamento-acustico/norme-nazionali/DPCM_5_12_97.pdf", "tema": "acustica"},
+  "amianto_dm_1994": {"titolo": "Metodologie tecniche per la bonifica dell'amianto negli edifici (D.M. 6 settembre 1994)", "url": "https://www.sanita.puglia.it/documents/20182/0/04_D.M._06.09.94+con+allegati.pdf/d447e740-568c-4c02-a808-7f64698d25f4", "tema": "amianto"}
  },
  "_da_aggiungere_come_documento": {
   "_nota": "Atti che non sono su Normattiva o di cui non abbiamo ancora l'URN certo: vanno in 'documenti' con l'indirizzo del PDF ufficiale (Gazzetta Ufficiale o sito del ministero o ente).",
-  "ntc_2018": "Norme tecniche per le costruzioni, D.M. 17 gennaio 2018",
-  "requisiti_minimi_2015": "D.M. 26 giugno 2015, requisiti minimi e linee guida APE",
-  "acustica_dpcm_1997": "D.P.C.M. 5 dicembre 1997, requisiti acustici passivi degli edifici",
-  "accordo_attrezzature_2012": "Accordo Stato-Regioni 22 febbraio 2012, abilitazione all'uso delle macchine movimento terra e di altre attrezzature",
   "accordo_manutentore_verde_2018": "Accordo Stato-Regioni 22 febbraio 2018, standard del manutentore del verde",
-  "patente_crediti_dm_132_2024": "D.M. 18 settembre 2024 n. 132, regolamento della patente a crediti",
-  "albo_gestori_delibera_amianto_2004": "Delibera n. 1 del 30 marzo 2004 dell'Albo Gestori Ambientali, categoria 10 (amianto)",
-  "fer_linee_guida_2016": "Linee guida della Conferenza delle Regioni del 22 dicembre 2016 sulla formazione degli installatori FER",
-  "dm_amianto_1994": "D.M. 6 settembre 1994, metodi per la bonifica dell'amianto"
+  "fer_linee_guida_2016": "Linee guida della Conferenza delle Regioni del 22 dicembre 2016 sulla formazione degli installatori FER"
  }
 }
