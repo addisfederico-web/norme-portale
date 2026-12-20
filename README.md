@@ -25,6 +25,12 @@ Testo vigente delle norme sulla casa (edilizia, locazioni, compravendita, tasse,
 
 **Privacy e IA**: codice della privacy (D.Lgs. 196/2003); intelligenza artificiale (L. 132/2025).
 
+**Dalla Gazzetta Ufficiale** (atti fuori da Normattiva, testo originale dal PDF ufficiale): Norme tecniche per le costruzioni (D.M. 17 gennaio 2018); requisiti minimi di prestazione energetica (D.M. 26 giugno 2015); Accordo Stato-Regioni 22 febbraio 2012 sulle attrezzature di lavoro. Da PDF ufficiali di enti pubblici: patente a crediti (D.M. 132/2024, da Normattiva), delibera dell'Albo Gestori Ambientali sull'amianto, D.P.C.M. 5 dicembre 1997 (acustica), D.M. 6 settembre 1994 (amianto).
+
+**Diritto dell'Unione europea** (da EUR-Lex, in italiano): F-gas (Reg. 2024/573 e Reg. 2015/2067); prestazione energetica nell'edilizia (Dir. 2024/1275); efficienza energetica (Dir. 2023/1791); rinnovabili (Dir. 2018/2001 e 2023/2413); prodotti da costruzione (Reg. 2024/3110 e 305/2011); progettazione ecocompatibile (Reg. 2024/1781); etichettatura energetica (Reg. 2017/1369); apparecchi a gas (Reg. 2016/426); ascensori (Dir. 2014/33); bassa tensione (Dir. 2014/35); amianto (Dir. 2009/148); locazioni brevi (Reg. 2024/1028); credito immobiliare (Dir. 2014/17); distribuzione assicurativa (Dir. 2016/97); diritti dei consumatori (Dir. 2011/83); GDPR (Reg. 2016/679); AI Act (Reg. 2024/1689); servizi digitali (Reg. 2022/2065); piattaforme e imprese (Reg. 2019/1150). Il testo è quello pubblicato nella Gazzetta ufficiale dell'UE; le versioni consolidate sono su EUR-Lex.
+
+Le norme tecniche CEI, UNI ed EN non sono comprese: sono protette da diritto d'autore e non si possono ridistribuire.
+
 In `fonti.json`, la sezione `_da_aggiungere_come_documento` elenca gli atti fuori da Normattiva (per esempio le Norme tecniche per le costruzioni e gli Accordi Stato-Regioni) da aggiungere in `documenti` con il PDF ufficiale. I decreti ministeriali presi da Normattiva vanno controllati dopo il primo giro: se in `dati/stato.json` hanno `ultimo_errore`, si spostano in `documenti`.
 
 Per aggiungerne una: una voce in `fonti.json`, con l'URN di Normattiva (lo si legge nel permalink dell'atto) oppure l'indirizzo del PDF ufficiale.
