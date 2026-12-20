@@ -1,5 +1,19 @@
 {
- "_ultimo_controllo": "2026-12-20T12:00:16+00:00",
+ "_ultimo_controllo": "2026-12-20T12:23:31+00:00",
+ "accordo_attrezzature_2012": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 1077,
+  "codice_redazionale": "12A02668",
+  "controllato": "2026-12-20",
+  "data_gu": "2012-03-12",
+  "eli": "https://www.gazzettaufficiale.it/eli/id/2012/03/12/12A02668/sg",
+  "fonte": "2012-03-12 12A02668",
+  "formato": "gu-html",
+  "sha256": "694bfe454fdeecbfba0694e5bd245683c2b372b339618f416843aef803dc31ea",
+  "tema": "sicurezza, cantieri",
+  "tipo": "gazzetta",
+  "titolo": "Accordo Stato-Regioni 22 febbraio 2012, abilitazione all'uso di macchine movimento terra e altre attrezzature"
+ },
  "acustica_447_1995": {
   "aggiornato": "2026-12-20",
   "caratteri": 58557,
@@ -14,6 +28,9 @@
   "tipo": "normattiva",
   "titolo": "Legge quadro sull'inquinamento acustico (L. 447/1995)"
  },
+ "acustica_dpcm_1997": {
+  "ultimo_errore": "2026-12-20"
+ },
  "affitti_brevi_50_2017": {
   "aggiornato": "2026-12-20",
   "caratteri": 434401,
@@ -27,6 +44,17 @@
   "tema": "locazioni, affitti brevi",
   "tipo": "normattiva",
   "titolo": "Locazioni brevi, art. 4 (D.L. 50/2017)"
+ },
+ "albo_gestori_delibera_amianto_2004": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 14261,
+  "controllato": "2026-12-20",
+  "fonte": "https://mase.gov.it/sites/default/files/archivio/allegati/alb_gest_amb/delibere/delibera_30_03_2004_01.pdf",
+  "formato": "pdf",
+  "sha256": "76561950e66291a4acc0e8135d2e45c695d427c759f43dbd75eb572ef20f0c8e",
+  "tema": "amianto",
+  "tipo": "documento",
+  "titolo": "Delibera n. 1 del 30 marzo 2004 dell'Albo Gestori Ambientali, iscrizione in categoria 10 (amianto)"
  },
  "albo_gestori_dm_120_2014": {
   "aggiornato": "2026-12-20",
@@ -55,6 +83,9 @@
   "tema": "amianto",
   "tipo": "normattiva",
   "titolo": "Cessazione dell'impiego dell'amianto (L. 257/1992)"
+ },
+ "amianto_dm_1994": {
+  "ultimo_errore": "2026-12-20"
  },
  "amministratori_dm_140_2014": {
   "aggiornato": "2026-12-20",
@@ -571,6 +602,23 @@
   "tipo": "normattiva",
   "titolo": "Disciplina dei mediatori (L. 39/1989)"
  },
+ "ntc_2018": {
+  "ultimo_errore": "2026-12-20"
+ },
+ "patente_crediti_dm_132_2024": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 97688,
+  "codice_redazionale": "24G00151",
+  "controllato": "2026-12-20",
+  "data_gu": "2024-09-20",
+  "eli": "https://www.normattiva.it/eli/id/2024/09/20/24G00151/CONSOLIDATED",
+  "fonte": "urn:nir:ministero.lavoro.e.politiche.sociali:decreto:2024-09-18;132",
+  "formato": "akn",
+  "sha256": "d1ddfb1b633ed06d0cf638bd5a87a703dc9b4f752c8608d2e087a38a05d27e1f",
+  "tema": "sicurezza, cantieri",
+  "tipo": "normattiva",
+  "titolo": "Regolamento della patente a crediti (D.M. 132/2024)"
+ },
  "pnrr_patente_crediti_19_2024": {
   "aggiornato": "2026-12-20",
   "caratteri": 435885,
@@ -696,6 +744,20 @@
   "tema": "pulizie, disinfestazioni",
   "tipo": "normattiva",
   "titolo": "Regolamento delle imprese di pulizia e disinfestazione (D.M. 274/1997)"
+ },
+ "requisiti_minimi_2015": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 560,
+  "codice_redazionale": "15A05198",
+  "controllato": "2026-12-20",
+  "data_gu": "2015-07-15",
+  "eli": "https://www.gazzettaufficiale.it/eli/id/2015/07/15/15A05198/sg",
+  "fonte": "2015-07-15 15A05198",
+  "formato": "gu-html",
+  "sha256": "af5627c1d221ce9cca287f6247d468ceeeba0b5a916707cb92d3c1cced2311c5",
+  "tema": "energia",
+  "tipo": "gazzetta",
+  "titolo": "Requisiti minimi di prestazione energetica degli edifici (D.M. 26 giugno 2015)"
  },
  "rilancio_34_2020": {
   "aggiornato": "2026-12-19",
@@ -836,5 +898,233 @@
   "tema": "vigilanza",
   "tipo": "normattiva",
   "titolo": "Testo unico delle leggi di pubblica sicurezza, vigilanza privata (R.D. 773/1931)"
+ },
+ "ue_affitti_brevi_2024_1028": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 95610,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32024R1028",
+  "fonte": "32024R1028",
+  "formato": "eurlex-html",
+  "sha256": "3d9e4dac48af39696409ae38f773db0f63faa1bfc299d735fe2f9cf5e92c518b",
+  "tema": "locazioni, affitti brevi",
+  "tipo": "eurlex",
+  "titolo": "Regolamento (UE) 2024/1028 sui dati delle locazioni brevi"
+ },
+ "ue_ai_act_2024_1689": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 669889,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32024R1689",
+  "fonte": "32024R1689",
+  "formato": "eurlex-html",
+  "sha256": "be21644bf7f857411dd5a15dfd89b8c61fb799e6bd127585a52c845c775f946f",
+  "tema": "IA",
+  "tipo": "eurlex",
+  "titolo": "Regolamento (UE) 2024/1689 sull'intelligenza artificiale (AI Act)"
+ },
+ "ue_amianto_2009_148": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 36589,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32009L0148",
+  "fonte": "32009L0148",
+  "formato": "eurlex-html",
+  "sha256": "36d8a330c47e29ef788c2e5296a2b2c679904a16c6dfa2b9f18ef553fc565498",
+  "tema": "amianto",
+  "tipo": "eurlex",
+  "titolo": "Direttiva 2009/148/CE sulla protezione dei lavoratori dall'amianto"
+ },
+ "ue_apparecchi_gas_2016_426": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 164369,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32016R0426",
+  "fonte": "32016R0426",
+  "formato": "eurlex-html",
+  "sha256": "cf642d8725ed510feac2593f385eca6e0c7209246bff0fe30b8011e1c294019f",
+  "tema": "impianti",
+  "tipo": "eurlex",
+  "titolo": "Regolamento (UE) 2016/426 sugli apparecchi a gas"
+ },
+ "ue_ascensori_2014_33": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 225243,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32014L0033",
+  "fonte": "32014L0033",
+  "formato": "eurlex-html",
+  "sha256": "33901a714a5c75bc2737ec386ded0904f2ad98975dd4ebeaa94c597f8bc18a9f",
+  "tema": "impianti",
+  "tipo": "eurlex",
+  "titolo": "Direttiva 2014/33/UE sugli ascensori"
+ },
+ "ue_bassa_tensione_2014_35": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 61354,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32014L0035",
+  "fonte": "32014L0035",
+  "formato": "eurlex-html",
+  "sha256": "2fce10de35684001822609196ef53e74c445965c8153913b7f99c1ed00572c1c",
+  "tema": "impianti",
+  "tipo": "eurlex",
+  "titolo": "Direttiva 2014/35/UE sul materiale elettrico (bassa tensione)"
+ },
+ "ue_credito_immobiliare_2014_17": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 277494,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32014L0017",
+  "fonte": "32014L0017",
+  "formato": "eurlex-html",
+  "sha256": "966de06e4f66ccf9bd5d1027c35116bfcd39337397cf0ebd26b95dd6b9d2bb5f",
+  "tema": "mutui",
+  "tipo": "eurlex",
+  "titolo": "Direttiva 2014/17/UE sul credito ai consumatori per beni immobili"
+ },
+ "ue_diritti_consumatori_2011_83": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 118996,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32011L0083",
+  "fonte": "32011L0083",
+  "formato": "eurlex-html",
+  "sha256": "b265c26159299d8164c20e903b43bce11dd30d01c6dd63f71720d180e5ad4a9c",
+  "tema": "contratti con i consumatori",
+  "tipo": "eurlex",
+  "titolo": "Direttiva 2011/83/UE sui diritti dei consumatori"
+ },
+ "ue_distribuzione_assicurativa_2016_97": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 181364,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32016L0097",
+  "fonte": "32016L0097",
+  "formato": "eurlex-html",
+  "sha256": "dcb7c1f681d3c3e53a9456eae061ac28e3570b5de62a9982687445e081288a3e",
+  "tema": "assicurazioni",
+  "tipo": "eurlex",
+  "titolo": "Direttiva (UE) 2016/97 sulla distribuzione assicurativa"
+ },
+ "ue_ecodesign_2024_1781": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 383020,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32024R1781",
+  "fonte": "32024R1781",
+  "formato": "eurlex-html",
+  "sha256": "6100bff612cc0f437ecef4a24d216ee99e707b6bf89b4b545b2a290c53a86ab8",
+  "tema": "prodotti, energia",
+  "tipo": "eurlex",
+  "titolo": "Regolamento (UE) 2024/1781 sulla progettazione ecocompatibile"
+ },
+ "ue_efficienza_energetica_2023_1791": {
+  "ultimo_errore": "2026-12-20"
+ },
+ "ue_epbd_2024_1275": {
+  "ultimo_errore": "2026-12-20"
+ },
+ "ue_etichettatura_energetica_2017_1369": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 98873,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32017R1369",
+  "fonte": "32017R1369",
+  "formato": "eurlex-html",
+  "sha256": "22c3772ec951f931b3ece7f28cfe2406b1fe7f1b0ab142d08782ef6e47fd9237",
+  "tema": "prodotti, energia",
+  "tipo": "eurlex",
+  "titolo": "Regolamento (UE) 2017/1369 sull'etichettatura energetica"
+ },
+ "ue_fgas_2024_573": {
+  "ultimo_errore": "2026-12-20"
+ },
+ "ue_fgas_certificazione_2015_2067": {
+  "ultimo_errore": "2026-12-20"
+ },
+ "ue_gdpr_2016_679": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 392689,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32016R0679",
+  "fonte": "32016R0679",
+  "formato": "eurlex-html",
+  "sha256": "a16e9bebd1050fd871e0263a34740fe7ceacb93ef5f61af4f40da34fac01300c",
+  "tema": "privacy",
+  "tipo": "eurlex",
+  "titolo": "Regolamento (UE) 2016/679, protezione dei dati personali (GDPR)"
+ },
+ "ue_piattaforme_imprese_2019_1150": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 120554,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32019R1150",
+  "fonte": "32019R1150",
+  "formato": "eurlex-html",
+  "sha256": "a5b249485d68a0af85ded30c052a098a2a276ecee2833b4a3fab5d118c4d7372",
+  "tema": "piattaforme",
+  "tipo": "eurlex",
+  "titolo": "Regolamento (UE) 2019/1150 sui rapporti tra piattaforme e imprese (P2B)"
+ },
+ "ue_prodotti_costruzione_2024_3110": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 419884,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32024R3110",
+  "fonte": "32024R3110",
+  "formato": "eurlex-html",
+  "sha256": "3bed57607e377c936811dff94ddb064542afa436061cf1d8ee6715c56071be4d",
+  "tema": "edilizia, prodotti",
+  "tipo": "eurlex",
+  "titolo": "Regolamento (UE) 2024/3110 sui prodotti da costruzione"
+ },
+ "ue_prodotti_costruzione_305_2011": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 162650,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32011R0305",
+  "fonte": "32011R0305",
+  "formato": "eurlex-html",
+  "sha256": "bd273df22f16d6936c3c27266d06a206118cb401f18ae76f7989ea3f1e5e8680",
+  "tema": "edilizia, prodotti",
+  "tipo": "eurlex",
+  "titolo": "Regolamento (UE) 305/2011 sui prodotti da costruzione (in vigore nel periodo transitorio)"
+ },
+ "ue_rinnovabili_2018_2001": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 510823,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32018L2001",
+  "fonte": "32018L2001",
+  "formato": "eurlex-html",
+  "sha256": "5ac1a75a63e47f1142f304d8aed7f84df669ff78c7afca003a006219135bf683",
+  "tema": "energia, impianti",
+  "tipo": "eurlex",
+  "titolo": "Direttiva (UE) 2018/2001 sulle fonti rinnovabili"
+ },
+ "ue_rinnovabili_2023_2413": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 713386,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32023L2413",
+  "fonte": "32023L2413",
+  "formato": "eurlex-html",
+  "sha256": "2a69baf9d3587ba5e359377402f188ea158a01f835eb15f7fa0ce56fadd8d7da",
+  "tema": "energia, impianti",
+  "tipo": "eurlex",
+  "titolo": "Direttiva (UE) 2023/2413 che modifica la direttiva sulle rinnovabili"
+ },
+ "ue_servizi_digitali_2022_2065": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 491366,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R2065",
+  "fonte": "32022R2065",
+  "formato": "eurlex-html",
+  "sha256": "c3b795650a08f2ae4bbee4f0d559e5f12cdd45b4f773d478cb266e977859cb5b",
+  "tema": "piattaforme",
+  "tipo": "eurlex",
+  "titolo": "Regolamento (UE) 2022/2065 sui servizi digitali (DSA)"
  }
 }

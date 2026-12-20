@@ -1,0 +1,483 @@
+# Direttiva 2014/35/UE sul materiale elettrico (bassa tensione)
+# Fonte: EUR-Lex, testo pubblicato nella Gazzetta ufficiale dell'Unione europea (CELEX 32014L0035)
+# Testo originale dell'atto UE: fa fede la Gazzetta ufficiale dell'Unione europea; le versioni consolidate sono su EUR-Lex.
+
+29.3.2014
+IT
+Gazzetta ufficiale dell'Unione europea
+L 96/357
+DIRETTIVA 2014/35/UE DEL PARLAMENTO EUROPEO E DEL CONSIGLIO
+del 26 febbraio 2014
+concernente l’armonizzazione delle legislazioni degli Stati membri relative alla messa a disposizione sul mercato del materiale elettrico destinato a essere adoperato entro taluni limiti di tensione
+(rifusione)
+(Testo rilevante ai fini del SEE)
+IL PARLAMENTO EUROPEO E IL CONSIGLIO DELL’UNIONE EUROPEA,
+visto il trattato sul funzionamento dell’Unione europea, in particolare l’articolo 114,
+vista la proposta della Commissione europea,
+previa trasmissione del progetto di atto legislativo ai parlamenti nazionali,
+visto il parere del Comitato economico e sociale europeo (1),
+deliberando secondo la procedura legislativa ordinaria (2),
+considerando quanto segue:
+(1)
+Poiché si rendono necessarie varie modifiche della direttiva 2006/95/CE del Parlamento europeo e del Consiglio, del 12 dicembre 2006, concernente il ravvicinamento delle legislazioni degli Stati membri relative al materiale elettrico destinato a essere adoperato entro taluni limiti di tensione (3), a fini di chiarezza è opportuno procedere alla sua rifusione.
+(2)
+Il regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti (4) stabilisce norme riguardanti l’accreditamento degli organismi di valutazione della conformità, fornisce un quadro per la vigilanza del mercato dei prodotti e per i controlli sui prodotti provenienti dai paesi terzi e stabilisce i principi generali della marcatura CE.
+(3)
+La decisione n. 768/2008/CE del Parlamento europeo e del Consiglio, del 9 luglio 2008, relativa a un quadro comune per la commercializzazione dei prodotti (5), stabilisce un quadro comune di principi generali e di disposizioni di riferimento da applicare in tutta la normativa settoriale, in modo da fornire una base coerente per la revisione o la rifusione di tale normativa. La direttiva 2006/95/CE dovrebbe pertanto essere adeguata a tale decisione.
+(4)
+La presente direttiva disciplina il materiale elettrico destinato a essere adoperato entro taluni limiti di tensione che è nuovo sul mercato dell’Unione al momento della sua immissione sul mercato, vale a dire il materiale elettrico nuovo prodotto da un fabbricante stabilito nell’Unione o quello, nuovo o usato, importato da un paese terzo.
+(5)
+La presente direttiva dovrebbe applicarsi a tutte le forme di fornitura, compresa la vendita a distanza.
+(6)
+Gli operatori economici dovrebbero essere responsabili della conformità del materiale elettrico alla presente direttiva, in funzione del rispettivo ruolo che rivestono nella catena di fornitura, in modo da garantire un elevato livello di protezione d'interessi pubblici, quali la salute e la sicurezza delle persone, degli animali domestici e dei beni, nonché una concorrenza leale sul mercato dell’Unione.
+(7)
+Tutti gli operatori economici che intervengono nella catena di fornitura e distribuzione dovrebbero adottare le misure necessarie per garantire la messa a disposizione sul mercato solo di materiale elettrico conforme alla presente direttiva. È necessario stabilire una ripartizione chiara e proporzionata degli obblighi corrispondenti al ruolo di ogni operatore economico nella catena di fornitura e distribuzione.
+(8)
+Per facilitare la comunicazione tra gli operatori economici, le autorità di vigilanza del mercato e i consumatori, gli Stati membri dovrebbero incoraggiare gli operatori economici a fornire l’indirizzo del sito Internet in aggiunta a quello postale.
+(9)
+Il fabbricante, possedendo le conoscenze dettagliate relative al processo di progettazione e produzione, si trova nella posizione migliore per eseguire la procedura di valutazione della conformità. La valutazione della conformità dovrebbe quindi rimanere obbligo esclusivo del fabbricante. La presente direttiva non prevede alcuna procedura di valutazione della conformità che richieda l’intervento di un organismo notificato.
+(10)
+È necessario garantire che il materiale elettrico proveniente da paesi terzi che entra nel mercato dell’Unione sia conforme alla presente direttiva e in particolare che i fabbricanti abbiano effettuato adeguate procedure di valutazione della conformità in merito a tale materiale elettrico. Occorre pertanto prevedere che gli importatori si assicurino di immettere sul mercato materiale elettrico conforme alle prescrizioni stabilite dalla presente direttiva e di non immettere sul mercato materiale elettrico che non è conforme a tali prescrizioni o presenta un rischio. Dovrebbe essere inoltre previsto che gli importatori si assicurino che siano state effettuate le procedure di valutazione della conformità e che la marcatura del materiale elettrico e la documentazione elaborata dai fabbricanti siano a disposizione delle autorità nazionali competenti a fini di controllo.
+(11)
+All’atto dell’immissione del materiale elettrico sul mercato, ogni importatore dovrebbe indicare sul materiale elettrico in questione il proprio nome, la propria denominazione commerciale registrata o il proprio marchio registrato e l’indirizzo postale al quale può essere contattato. È opportuno prevedere eccezioni qualora le dimensioni o la natura del materiale elettrico non consentano tale indicazione. Le eccezioni comprendono il caso in cui l’importatore dovrebbe aprire l’imballaggio per apporre il proprio nome e indirizzo sul materiale elettrico.
+(12)
+Il distributore mette il materiale elettrico a disposizione sul mercato dopo che il fabbricante o l’importatore lo ha immesso sul mercato e dovrebbe agire con la dovuta cautela per garantire che la manipolazione del materiale elettrico non incida negativamente sulla sua conformità.
+(13)
+Qualsiasi operatore economico che immetta sul mercato materiale elettrico con il proprio nome o marchio commerciale oppure modifichi materiale elettrico in modo tale da incidere sulla conformità alla presente direttiva dovrebbe esserne considerato il fabbricante e assumersi pertanto i relativi obblighi.
+(14)
+I distributori e gli importatori, vista la loro vicinanza al mercato, dovrebbero essere coinvolti nei compiti di vigilanza del mercato svolti dalle autorità nazionali competenti e dovrebbero essere pronti a parteciparvi attivamente, fornendo a tali autorità tutte le informazioni necessarie sul materiale elettrico in questione.
+(15)
+Garantire la tracciabilità del materiale elettrico in tutta la catena di fornitura contribuisce a semplificare la vigilanza del mercato e a migliorarne l’efficienza. Un sistema efficiente di tracciabilità facilita alle autorità di vigilanza del mercato il compito di rintracciare l’operatore economico che ha messo a disposizione sul mercato materiale elettrico non conforme. Nel conservare le informazioni richieste ai sensi della presente direttiva per l’identificazione di altri operatori economici, questi ultimi non dovrebbero essere tenuti ad aggiornare tali informazioni concernenti gli altri operatori economici che hanno fornito loro materiale elettrico o ai quali essi hanno fornito materiale elettrico.
+(16)
+È opportuno che la presente direttiva si limiti a formulare gli obiettivi di sicurezza. Per agevolare la valutazione della conformità a tali obiettivi, è necessario, al fine della formulazione di specifiche tecniche dettagliate, conferire la presunzione di conformità al materiale elettrico conforme alle norme armonizzate adottate ai sensi del regolamento (UE) n. 1025/2012 del Parlamento europeo e del Consiglio, del 25 ottobre 2012, sulla normalizzazione europea (6).
+(17)
+Il regolamento (UE) n. 1025/2012 prevede una procedura relativa alle obiezioni alle norme armonizzate che non soddisfino completamente gli obiettivi di sicurezza di cui alla presente direttiva.
+(18)
+Le norme armonizzate pertinenti per la presente direttiva dovrebbero tenere conto anche della Convenzione delle Nazioni Unite sui diritti delle persone con disabilità (7).
+(19)
+Per il materiale elettrico per il quale non esistono ancora norme armonizzate, la libera circolazione dovrebbe essere assicurata ricorrendo alle disposizioni in materia di sicurezza delle norme internazionali elaborate dalla Commissione elettrotecnica internazionale o a norme nazionali.
+(20)
+Per consentire agli operatori economici di dimostrare e alle autorità competenti di garantire che il materiale elettrico messo a disposizione sul mercato è conforme agli obiettivi di sicurezza, è necessario prevedere procedure di valutazione della conformità. La decisione n. 768/2008/CE contiene una serie di moduli per le procedure di valutazione della conformità, che vanno dalla procedura meno severa a quella più severa con un rigore proporzionale al livello di rischio effettivo e di sicurezza richiesto. Per garantire la coerenza intersettoriale ed evitare varianti ad hoc, è opportuno che le procedure di valutazione della conformità siano scelte tra questi moduli.
+(21)
+I fabbricanti dovrebbero redigere una dichiarazione di conformità UE che fornisca le informazioni richieste a norma della presente direttiva sulla conformità del materiale elettrico alla presente direttiva e altri atti pertinenti della normativa di armonizzazione dell’Unione.
+(22)
+Per garantire un accesso effettivo alle informazioni a fini di vigilanza del mercato, le informazioni necessarie per identificare tutti gli atti dell’Unione applicabili dovrebbero essere disponibili in un’unica dichiarazione di conformità UE. Al fine di ridurre gli oneri amministrativi a carico degli operatori economici, tale dichiarazione unica UE può essere un fascicolo comprendente le dichiarazioni di conformità individuali pertinenti.
+(23)
+La marcatura CE, che indica la conformità del materiale elettrico, è la conseguenza visibile di un intero processo che comprende la valutazione della conformità in senso lato. I principi generali che disciplinano il marchio CE sono esposti nel regolamento (CE) n. 765/2008, mentre la presente direttiva dovrebbe dettare le norme che disciplinano l’apposizione della marcatura CE.
+(24)
+Per garantire la certezza del diritto, è necessario chiarire che al materiale elettrico si applicano le norme in materia di vigilanza del mercato dell’Unione e di controlli sui prodotti che entrano nel mercato dell’Unione di cui al regolamento (CE) n. 765/2008. La presente direttiva non dovrebbe impedire agli Stati membri di scegliere le autorità competenti incaricate dello svolgimento di tali compiti.
+(25)
+Gli Stati membri dovrebbero adottare tutti i provvedimenti opportuni per assicurare che il materiale elettrico possa essere immesso sul mercato soltanto se, adeguatamente immagazzinato e usato ai fini cui è destinato, o in condizioni d’uso ragionevolmente prevedibili, non mette in pericolo la salute e la sicurezza delle persone. Il materiale elettrico dovrebbe essere considerato non conforme agli obiettivi di sicurezza stabiliti dalla presente direttiva soltanto in condizioni d’uso ragionevolmente prevedibili, vale a dire quando tale uso possa derivare da un comportamento umano lecito e facilmente prevedibile.
+(26)
+La direttiva 2006/95/CE prevede già una procedura di salvaguardia che si applica solo in caso di disaccordo tra Stati membri sulle misure prese da uno Stato membro. Per aumentare la trasparenza e ridurre i tempi procedurali è necessario migliorare la procedura di salvaguardia attuale al fine di migliorarne l’efficienza e avvalersi delle conoscenze disponibili negli Stati membri.
+(27)
+È opportuno completare il sistema attuale con una procedura che consente di informare le parti interessate delle misure di cui è prevista l’adozione in relazione al materiale elettrico che presenta un rischio per la salute o la sicurezza delle persone, degli animali domestici o dei beni. Esso dovrebbe consentire inoltre alle autorità di vigilanza del mercato, in cooperazione con gli operatori economici interessati, di intervenire in una fase più precoce per quanto riguarda tale materiale elettrico.
+(28)
+Qualora gli Stati membri e la Commissione concordino sul fatto che una misura presa da uno Stato membro sia giustificata, non occorre prevedere ulteriori interventi della Commissione, ad eccezione dei casi in cui la non conformità possa essere attribuita a carenze di una norma armonizzata.
+(29)
+Al fine di garantire condizioni uniformi di esecuzione della presente direttiva, dovrebbero essere attribuite alla Commissione competenze di esecuzione. Tali competenze dovrebbero essere esercitate conformemente al regolamento (UE) n. 182/2011 del Parlamento europeo e del Consiglio, del 16 febbraio 2011, che stabilisce le regole e i principi generali relativi alle modalità di controllo da parte degli Stati membri dell’esercizio delle competenze di esecuzione attribuite alla Commissione (8).
+(30)
+Per l’adozione di atti di esecuzione relativi al materiale elettrico conforme che presenti un rischio per la salute o la sicurezza delle persone o altri aspetti di protezione del pubblico interesse si dovrebbe ricorrere alla procedura d’esame.
+(31)
+Per imperativi motivi d’urgenza debitamente giustificati connessi al materiale elettrico conforme che presenti un rischio per la salute o la sicurezza delle persone, degli animali domestici o dei beni, la Commissione dovrebbe adottare atti di esecuzione immediatamente applicabili.
+(32)
+In linea con la prassi corrente, il comitato istituito a norma della presente direttiva può svolgere un ruolo utile esaminando le questioni concernenti l’applicazione della direttiva stessa sollevate dal suo presidente o dal rappresentante di uno Stato membro in conformità del suo regolamento interno.
+(33)
+Ogniqualvolta si esaminino questioni relative alla presente direttiva, ad eccezione della sua attuazione o di sue violazioni, vale a dire in un gruppo di esperti della Commissione, il Parlamento europeo dovrebbe ricevere, in linea con la prassi corrente, tutte le informazioni e la documentazione, nonché, ove opportuno, l’invito a partecipare a tali riunioni.
+(34)
+La Commissione dovrebbe determinare mediante atti di esecuzione e, in virtù della loro natura speciale, senza applicare il regolamento (UE) n. 182/2011, se le misure adottate dagli Stati membri nei confronti del materiale elettrico non conforme siano giustificate o meno.
+(35)
+Gli Stati membri dovrebbero stabilire regole quanto alle sanzioni applicabili in caso di violazione delle disposizioni di diritto nazionale adottate ai sensi della presente direttiva e assicurare che esse siano applicate. Le sanzioni previste dovrebbero essere efficaci, proporzionate e dissuasive.
+(36)
+È necessario prevedere un regime transitorio ragionevole che consenta di mettere a disposizione sul mercato, senza che sia necessario rispettare altri requisiti relativi ai prodotti, materiale elettrico che, prima della data di applicazione delle disposizioni nazionali che recepiscono la presente direttiva, è già stato immesso sul mercato a norma della direttiva 2006/95/CE. I distributori dovrebbero quindi poter fornire materiale elettrico immesso sul mercato, vale a dire gli stock che si trovano già nella catena di distribuzione, prima della data di applicazione delle disposizioni nazionali di recepimento della presente direttiva.
+(37)
+Poiché l’obiettivo della presente direttiva, vale a dire garantire che il materiale elettrico sul mercato soddisfi obiettivi di sicurezza che offrano un livello elevato di protezione della salute e della sicurezza delle persone, degli animali domestici e dei beni, assicurando nel contempo il funzionamento del mercato interno, non può essere conseguito in misura sufficiente dagli Stati membri ma, a motivo della sua portata e dei suoi effetti, può essere conseguito meglio a livello di Unione, quest’ultima può intervenire in base al principio di sussidiarietà sancito dall’articolo 5 del trattato sull’Unione europea. La presente direttiva si limita a quanto è necessario per conseguire tale obiettivo in ottemperanza al principio di proporzionalità enunciato nello stesso articolo.
+(38)
+L’obbligo di recepimento della presente direttiva nel diritto interno dovrebbe essere limitato alle disposizioni che costituiscono una modifica sostanziale rispetto alla direttiva precedente. L’obbligo di recepire le disposizioni che restano immutate discende dalla direttiva precedente.
+(39)
+La presente direttiva dovrebbe far salvi gli obblighi degli Stati membri relativi ai termini di recepimento nel diritto interno e alla data di applicazione delle direttive di cui all’allegato V,
+HANNO ADOTTATO LA PRESENTE DIRETTIVA:
+CAPO 1
+DISPOSIZIONI GENERALI
+
+Art. 1 - Oggetto e ambito di applicazione
+L’obiettivo della presente direttiva è garantire che il materiale elettrico sul mercato soddisfi requisiti che offrano un livello elevato di protezione della salute e della sicurezza delle persone, degli animali domestici e dei beni, assicurando nel contempo il funzionamento del mercato interno.
+La presente direttiva si applica al materiale elettrico destinato ad essere adoperato ad una tensione nominale compresa fra 50 e 1 000 V in corrente alternata e fra 75 e 1 500 V in corrente continua, fatta eccezione per i materiali e per i fenomeni di cui all’allegato II.
+
+Art. 2 - Definizioni
+Ai fini della presente direttiva si intende per:
+1) «messa a disposizione sul mercato»: la fornitura di materiale elettrico per la distribuzione, il consumo o l’uso sul mercato dell’Unione nel corso di un’attività commerciale, a titolo oneroso o gratuito;
+2) «immissione sul mercato»: la prima messa a disposizione sul mercato dell’Unione di materiale elettrico;
+3) «fabbricante»: la persona fisica o giuridica che fabbrica materiale elettrico, o che lo fa progettare o fabbricare, e commercializza tale materiale con il proprio nome o marchio commerciale;
+4) «rappresentante autorizzato»: la persona fisica o giuridica stabilita nell’Unione che ha ricevuto da un fabbricante un mandato scritto che la autorizza ad agire a suo nome in relazione a determinati compiti;
+5) «importatore»: la persona fisica o giuridica stabilita nell’Unione che immette sul mercato dell’Unione materiale elettrico originario di un paese terzo;
+6) «distributore»: la persona fisica o giuridica presente nella catena di fornitura, diversa dal fabbricante o dall’importatore, che mette a disposizione sul mercato materiale elettrico;
+7) «operatori economici»: il fabbricante, il rappresentante autorizzato, l’importatore e il distributore;
+8) «specifica tecnica»: un documento che prescrive i requisiti tecnici che il materiale elettrico deve soddisfare;
+9) «norma armonizzata»: la norma armonizzata di cui all’articolo 2, punto 1, lettera c), del regolamento (UE) n. 1025/2012;
+10) «valutazione della conformità»: il processo atto a dimostrare il rispetto degli obiettivi di sicurezza menzionati all’articolo 3 ed enunciati nell’allegato I relativi al materiale elettrico;
+11) «richiamo»: qualsiasi misura volta a ottenere la restituzione di materiale elettrico già messo a disposizione dell’utilizzatore finale;
+12) «ritiro»: qualsiasi misura volta a impedire la messa a disposizione sul mercato di materiale elettrico presente nella catena di fornitura;
+13) «normativa di armonizzazione dell’Unione»: qualunque normativa dell’Unione che armonizza le condizioni di commercializzazione dei prodotti;
+14) «marcatura CE»: una marcatura mediante la quale il fabbricante indica che il materiale elettrico è conforme ai requisiti applicabili stabiliti nella normativa di armonizzazione dell’Unione che ne prevede l’apposizione.
+
+Art. 3 - Messa a disposizione sul mercato e obiettivi di sicurezza
+Il materiale elettrico può essere messo a disposizione sul mercato dell’Unione solo se, costruito conformemente alla regola dell’arte in materia di sicurezza valida all’interno dell’Unione, non compromette, in caso di installazione e di manutenzione non difettose e di utilizzazione conforme alla sua destinazione, la salute e la sicurezza delle persone e degli animali domestici o dei beni.
+L’allegato I elenca i principali elementi degli obiettivi di sicurezza.
+
+Art. 4 - Libera circolazione
+Gli Stati membri non ostacolano, relativamente agli aspetti disciplinati dalla presente direttiva, la messa a disposizione sul mercato di materiale elettrico che risulta conforme alla presente direttiva.
+
+Art. 5 - Fornitura di elettricità
+Gli Stati membri assicurano che le imprese distributrici di elettricità, per quanto riguarda il materiale elettrico, non subordinino il raccordo e la fornitura di elettricità agli utenti a requisiti di sicurezza più rigorosi degli obiettivi di sicurezza menzionati all’articolo 3 ed enunciati nell’allegato I.
+CAPO 2
+OBBLIGHI DEGLI OPERATORI ECONOMICI
+
+Art. 6 - Obblighi dei fabbricanti
+1. All’atto dell’immissione del loro materiale elettrico sul mercato, i fabbricanti assicurano che sia stato progettato e fabbricato conformemente agli obiettivi di sicurezza menzionati all’articolo 3 ed enunciati nell’allegato I.
+2. I fabbricanti preparano la documentazione tecnica di cui all’allegato III ed eseguono o fanno eseguire la procedura di valutazione della conformità di cui al medesimo allegato.
+Qualora la conformità del materiale elettrico agli obiettivi di sicurezza menzionati all’articolo 3 ed enunciati nell’allegato I sia stata dimostrata mediante la procedura di valutazione della conformità di cui al primo comma, i fabbricanti redigono una dichiarazione di conformità UE e appongono la marcatura CE.
+3. I fabbricanti conservano la documentazione tecnica di cui all’allegato III e la dichiarazione di conformità UE per dieci anni dalla data in cui il materiale elettrico è stato immesso sul mercato.
+4. I fabbricanti garantiscono che siano predisposte le procedure necessarie affinché la produzione in serie continui a essere conforme alla presente direttiva. Si tiene debitamente conto delle modifiche della progettazione o delle caratteristiche del prodotto, nonché delle modifiche delle norme armonizzate di cui all’articolo 12, delle norme internazionali o nazionali di cui agli articoli 13 e 14 o delle altre specifiche tecniche con riferimento alle quali è dichiarata la conformità del materiale elettrico.
+Laddove ritenuto necessario in considerazione dei rischi presentati dal materiale elettrico, i fabbricanti eseguono, per proteggere la salute e la sicurezza dei consumatori, una prova a campione sul materiale elettrico messo a disposizione sul mercato, esaminano i reclami, il materiale elettrico non conforme e i richiami del materiale elettrico non conforme, mantengono, se del caso, un registro degli stessi e informano i distributori di tale monitoraggio.
+5. I fabbricanti garantiscono che sul materiale elettrico da essi immesso sul mercato sia apposto un numero di tipo, di lotto, di serie oppure qualsiasi altro elemento che ne consenta l’identificazione, oppure, qualora le dimensioni o la natura del materiale elettrico non lo consentano, che le informazioni prescritte siano fornite sull’imballaggio o in un documento di accompagnamento del materiale elettrico.
+6. I fabbricanti indicano sul materiale elettrico il loro nome, la loro denominazione commerciale registrata o il loro marchio registrato e l’indirizzo postale al quale possono essere contattati oppure, ove ciò non sia possibile, sull’imballaggio o in un documento di accompagnamento del materiale elettrico. L’indirizzo indica un unico punto presso il quale il fabbricante può essere contattato. Le informazioni relative al contatto sono in una lingua facilmente comprensibile per l’utilizzatore finale e le autorità di vigilanza del mercato.
+7. I fabbricanti garantiscono che il materiale elettrico sia accompagnato da istruzioni e informazioni sulla sicurezza in una lingua che può essere facilmente compresa dai consumatori e dagli altri utilizzatori finali, secondo quanto determinato dallo Stato membro interessato. Tali istruzioni e informazioni sulla sicurezza, al pari di qualunque etichettatura, devono essere chiare, comprensibili e intelligibili.
+8. I fabbricanti che ritengono o hanno motivo di ritenere che il materiale elettrico da essi immesso sul mercato non sia conforme alla presente direttiva prendono immediatamente le misure correttive necessarie per rendere conforme tale materiale elettrico, per ritirarlo o richiamarlo, a seconda dei casi. Inoltre, qualora il materiale elettrico presenti un rischio, i fabbricanti ne informano immediatamente le autorità nazionali competenti degli Stati membri in cui hanno messo a disposizione sul mercato il materiale elettrico, indicando in particolare i dettagli relativi alla non conformità e qualsiasi misura correttiva presa.
+9. I fabbricanti, a seguito di una richiesta motivata di un’autorità nazionale competente, forniscono a quest’ultima tutte le informazioni e la documentazione, in formato cartaceo o elettronico, necessarie per dimostrare la conformità del materiale elettrico alla presente direttiva, in una lingua che può essere facilmente compresa da tale autorità. Cooperano con tale autorità, su sua richiesta, a qualsiasi azione intrapresa per eliminare i rischi presentati dal materiale elettrico da essi immesso sul mercato.
+
+Art. 7 - Rappresentanti autorizzati
+1. Il fabbricante può nominare, mediante mandato scritto, un rappresentante autorizzato.
+Gli obblighi di cui all’articolo 6, paragrafo 1, e l’obbligo di redigere la documentazione tecnica di cui all’articolo 6, paragrafo 2, non rientrano nel mandato del rappresentante autorizzato.
+2. Il rappresentante autorizzato esegue i compiti specificati nel mandato ricevuto dal fabbricante. Il mandato consente al rappresentante autorizzato di eseguire almeno i seguenti compiti:
+a)
+mantenere a disposizione delle autorità nazionali di vigilanza del mercato la dichiarazione di conformità UE e la documentazione tecnica per dieci anni dalla data in cui il materiale elettrico è stato immesso sul mercato;
+b)
+a seguito di una richiesta motivata di un’autorità nazionale competente, fornire a tale autorità tutte le informazioni e la documentazione necessarie per dimostrare la conformità del materiale elettrico;
+c)
+cooperare con le autorità nazionali competenti, su loro richiesta, a qualsiasi azione intrapresa per eliminare i rischi presentati dal materiale elettrico che rientra nel mandato del rappresentante autorizzato.
+
+Art. 8 - Obblighi degli importatori
+1. Gli importatori immettono sul mercato solo il materiale elettrico conforme.
+2. Prima di immettere il materiale elettrico sul mercato, gli importatori assicurano che il fabbricante abbia eseguito l’appropriata procedura di valutazione della conformità. Essi assicurano che il fabbricante abbia preparato la documentazione tecnica, che sul materiale elettrico sia apposta la marcatura CE, che quest’ultimo sia accompagnato dai documenti prescritti e che il fabbricante abbia rispettato le prescrizioni di cui all’articolo 6, paragrafi 5 e 6.
+L’importatore, se ritiene o ha motivo di ritenere che il materiale elettrico non sia conforme agli obiettivi di sicurezza menzionati all’articolo 3 ed enunciati nell’allegato I, non immette il materiale elettrico sul mercato fino a quando non sia stato reso conforme. Inoltre, quando il materiale elettrico presenta un rischio, l’importatore ne informa il fabbricante e le autorità di vigilanza del mercato.
+3. Gli importatori indicano sul materiale elettrico il loro nome, la loro denominazione commerciale registrata o il loro marchio registrato e l’indirizzo postale al quale possono essere contattati oppure, ove ciò non sia possibile, sull’imballaggio o in un documento di accompagnamento del materiale elettrico. Le informazioni relative al contatto sono in una lingua facilmente comprensibile per l’utilizzatore finale e le autorità di vigilanza del mercato.
+4. Gli importatori garantiscono che il materiale elettrico sia accompagnato da istruzioni e informazioni sulla sicurezza in una lingua facilmente compresa dai consumatori e dagli altri utilizzatori finali, secondo quanto determinato dallo Stato membro interessato.
+5. Gli importatori garantiscono che, mentre il materiale elettrico è sotto la loro responsabilità, le condizioni di immagazzinamento o di trasporto non mettano a rischio la sua conformità agli obiettivi di sicurezza menzionati all’articolo 3 ed enunciati nell’allegato I.
+6. Laddove ritenuto necessario in considerazione dei rischi presentati dal materiale elettrico, gli importatori eseguono, per proteggere la salute e la sicurezza dei consumatori, una prova a campione sul materiale elettrico messo a disposizione sul mercato, esaminano i reclami, il materiale elettrico non conforme e i richiami del materiale elettrico non conforme, mantengono, se del caso, un registro degli stessi e informano i distributori di tale monitoraggio.
+7. Gli importatori che ritengono o hanno motivo di ritenere che il materiale elettrico da essi immesso sul mercato non sia conforme alla presente direttiva prendono immediatamente le misure correttive necessarie per rendere conforme tale materiale elettrico, per ritirarlo o richiamarlo, a seconda dei casi. Inoltre, qualora il materiale elettrico presenti un rischio, gli importatori ne informano immediatamente le autorità nazionali competenti degli Stati membri in cui hanno messo a disposizione sul mercato il materiale elettrico, indicando in particolare i dettagli relativi alla non conformità e qualsiasi misura correttiva presa.
+8. Per dieci anni dalla data in cui il materiale elettrico è stato immesso sul mercato gli importatori mantengono la dichiarazione di conformità UE a disposizione delle autorità di vigilanza del mercato; garantiscono inoltre che, su richiesta, la documentazione tecnica sarà messa a disposizione di tali autorità.
+9. Gli importatori, a seguito di una richiesta motivata di un’autorità nazionale competente, forniscono a quest’ultima tutte le informazioni e la documentazione, in formato cartaceo o elettronico, necessarie per dimostrare la conformità del materiale elettrico, in una lingua che può essere facilmente compresa da tale autorità. Cooperano con tale autorità, su sua richiesta, a qualsiasi azione intrapresa per eliminare i rischi presentati dal materiale elettrico da essi immesso sul mercato.
+
+Art. 9 - Obblighi dei distributori
+1. Quando mettono il materiale elettrico a disposizione sul mercato, i distributori applicano con la dovuta diligenza le prescrizioni della presente direttiva.
+2. Prima di mettere il materiale elettrico a disposizione sul mercato i distributori verificano che esso rechi la marcatura CE, sia accompagnato dalla documentazione richiesta nonché da istruzioni e informazioni sulla sicurezza in una lingua facilmente compresa dai consumatori e dagli altri utilizzatori finali nello Stato membro in cui il materiale elettrico deve essere messo a disposizione sul mercato e che il fabbricante e l’importatore si siano conformati alle prescrizioni di cui rispettivamente all’articolo 6, paragrafi 5 e 6, e all’articolo 8, paragrafo 3.
+Il distributore, se ritiene o ha motivo di ritenere che il materiale elettrico non sia conforme agli obiettivi di sicurezza menzionati all’articolo 3 ed enunciati nell’allegato I, non mette il materiale elettrico a disposizione sul mercato fino a quando esso non sia stato reso conforme. Inoltre, quando il materiale elettrico presenta un rischio, il distributore ne informa il fabbricante o l’importatore e le autorità di vigilanza del mercato.
+3. Gli importatori garantiscono che, mentre il materiale elettrico è sotto la loro responsabilità, le condizioni di immagazzinamento o di trasporto non mettano a rischio la sua conformità agli obiettivi di sicurezza menzionati all’articolo 3 ed enunciati nell’allegato I.
+4. I distributori che ritengono o hanno motivo di ritenere che il materiale elettrico da essi messo a disposizione sul mercato non sia conforme alla presente direttiva si assicurano che siano prese le misure correttive necessarie per rendere conforme tale materiale elettrico, per ritirarlo o richiamarlo, a seconda dei casi. Inoltre, qualora il materiale elettrico presenti un rischio, i distributori ne informano immediatamente le autorità nazionali competenti degli Stati membri in cui hanno messo a disposizione sul mercato il materiale elettrico, indicando in particolare i dettagli relativi alla non conformità e qualsiasi misura correttiva presa.
+5. I distributori, a seguito di una richiesta motivata di un’autorità nazionale competente, forniscono a quest’ultima tutte le informazioni e la documentazione, in formato cartaceo o elettronico, necessarie per dimostrare la conformità del materiale elettrico. Cooperano con tale autorità, su sua richiesta, a qualsiasi azione intrapresa per eliminare i rischi presentati dal materiale elettrico da essi messo a disposizione sul mercato.
+
+Art. 10 - Casi in cui gli obblighi dei fabbricanti si applicano agli importatori e ai distributori
+Un importatore o distributore è ritenuto un fabbricante ai fini della presente direttiva ed è soggetto agli obblighi del fabbricante di cui all’articolo 6 quando immette sul mercato materiale elettrico con il proprio nome o marchio commerciale o modifica materiale elettrico già immesso sul mercato in modo tale da poterne condizionare la conformità alla presente direttiva.
+
+Art. 11 - Identificazione degli operatori economici
+Gli operatori economici indicano alle autorità di vigilanza che ne facciano richiesta:
+a)
+qualsiasi operatore economico che abbia fornito loro materiale elettrico;
+b)
+qualsiasi operatore economico cui abbiano fornito materiale elettrico.
+Gli operatori economici devono essere in grado di presentare le informazioni di cui al primo comma per dieci anni dal momento in cui sia stato loro fornito materiale elettrico e per dieci anni dal momento in cui essi abbiano fornito materiale elettrico.
+CAPO 3
+CONFORMITÀ DEL MATERIALE ELETTRICO
+
+Art. 12 - Presunzione di conformità sulla base di norme armonizzate
+Il materiale elettrico che è conforme alle norme armonizzate o a parti di esse i cui riferimenti sono stati pubblicati nella Gazzetta ufficiale dell’Unione europea è considerato conforme agli obiettivi di sicurezza di tali norme o parti di esse menzionati all’articolo 3 ed enunciati nell’allegato I.
+
+Art. 13 - Presunzione di conformità sulla base di norme internazionali
+1. Ove non siano state elaborate e pubblicate norme armonizzate di cui all’articolo 12, gli Stati membri adottano ogni misura opportuna affinché le autorità competenti, ai fini della messa a disposizione sul mercato di cui all’articolo 3 o della libera circolazione di cui all’articolo 4, considerino del pari rispondente agli obiettivi di sicurezza menzionati all’articolo 3 ed enunciati nell’allegato I il materiale elettrico conforme alle disposizioni in materia di sicurezza delle norme internazionali elaborate dalla «International Electrotechnical Commission» (IEC) (Commissione elettrotecnica internazionale) per le quali sia stata espletata la procedura di pubblicazione di cui ai paragrafi 2 e 3 del presente articolo.
+2. Le disposizioni in materia di sicurezza di cui al paragrafo 1 sono notificate dalla Commissione agli Stati membri. La Commissione, dopo aver consultato gli Stati membri, indica le disposizioni in materia di sicurezza e, in particolare, le varianti di cui raccomanda la pubblicazione.
+3. Entro tre mesi gli Stati membri comunicano alla Commissione le loro eventuali obiezioni alle disposizioni in materia di sicurezza notificate conformemente al paragrafo 2, menzionando le ragioni di sicurezza che si oppongono all’accettazione di questa o quella disposizione.
+I riferimenti alle disposizioni in materia di sicurezza nei cui confronti non sia stata mossa alcuna obiezione sono pubblicati, a titolo d’informazione, nella Gazzetta ufficiale dell’Unione europea.
+
+Art. 14 - Presunzione di conformità sulla base di norme nazionali
+Ove non siano state elaborate e pubblicate norme armonizzate di cui all’articolo 12 e siano state pubblicate norme internazionali di cui all’articolo 13, gli Stati membri adottano ogni misura opportuna affinché le autorità competenti, ai fini della messa a disposizione sul mercato di cui all’articolo 3 o della libera circolazione di cui all’articolo 4, considerino del pari rispondente agli obiettivi di sicurezza menzionati all’articolo 3 ed enunciati nell’allegato I il materiale elettrico costruito in conformità delle disposizioni in materia di sicurezza delle norme applicate nello Stato membro in cui è stato fabbricato, quando detto materiale garantisce un livello di sicurezza equivalente a quello richiesto sul proprio territorio.
+
+Art. 15 - Dichiarazione di conformità UE
+1. La dichiarazione di conformità UE attesta il rispetto degli obiettivi di sicurezza menzionati all’articolo 3 ed enunciati nell’allegato I.
+2. La dichiarazione di conformità UE ha la struttura tipo di cui all’allegato IV, contiene gli elementi specificati nel modulo A di cui all’allegato III ed è continuamente aggiornata. Essa è tradotta nella lingua o nelle lingue richieste dallo Stato membro nel quale il materiale elettrico è immesso o messo a disposizione sul mercato.
+3. Se al materiale elettrico si applicano più atti dell’Unione che prescrivono una dichiarazione di conformità UE, viene compilata un’unica dichiarazione di conformità UE in rapporto a tutti questi atti dell’Unione. La dichiarazione contiene gli estremi degli atti dell’Unione, compresi i riferimenti della loro pubblicazione.
+4. Con la dichiarazione di conformità UE il fabbricante si assume la responsabilità della conformità del materiale elettrico alle prescrizioni di cui alla presente direttiva.
+
+Art. 16 - Principi generali della marcatura CE
+La marcatura CE è soggetta ai principi generali esposti all’articolo 30 del regolamento (CE) n. 765/2008.
+
+Art. 17 - Regole e condizioni per l’apposizione della marcatura CE
+1. La marcatura CE è apposta in modo visibile, leggibile e indelebile sul materiale elettrico o sulla sua targhetta. Qualora non sia possibile o la natura del materiale elettrico non lo consenta, essa è apposta sul suo imballaggio e sui documenti di accompagnamento.
+2. La marcatura CE è apposta sul materiale elettrico prima della sua immissione sul mercato.
+3. Gli Stati membri si avvalgono dei meccanismi esistenti per garantire un’applicazione corretta del regime che disciplina la marcatura CE e promuovono le azioni opportune contro l’uso improprio di tale marcatura.
+CAPO 4
+VIGILANZA DEL MERCATO DELL’UNIONE, CONTROLLO DEL MATERIALE ELETTRICO CHE ENTRA NEL MERCATO DELL’UNIONE E PROCEDURA DI SALVAGUARDIA DELL’UNIONE
+
+Art. 18 - Vigilanza del mercato dell’Unione e controllo del materiale elettrico che entra nel mercato dell’Unione
+Al materiale elettrico si applicano l’articolo 15, paragrafo 3, e gli articoli da 16 a 29 del regolamento (CE) n. 765/2008.
+
+Art. 19 - Procedura a livello nazionale per il materiale elettrico che presenta rischi
+1. Qualora le autorità di vigilanza del mercato di uno Stato membro abbiano motivi sufficienti per ritenere che un materiale elettrico disciplinato dalla presente direttiva presenti un rischio per la salute o la sicurezza delle persone, degli animali domestici o dei beni, essi effettuano una valutazione del materiale elettrico interessato che investa tutte le prescrizioni pertinenti di cui alla presente direttiva. A tal fine, gli operatori economici interessati cooperano ove necessario con le autorità di vigilanza del mercato.
+Se nel corso della valutazione di cui al primo comma le autorità di vigilanza del mercato concludono che il materiale elettrico non rispetta le prescrizioni di cui alla presente direttiva, chiedono tempestivamente all’operatore economico interessato di adottare tutte le misure correttive del caso al fine di rendere il materiale elettrico conforme alle suddette prescrizioni oppure di ritirarlo o di richiamarlo dal mercato entro un termine ragionevole e proporzionato alla natura del rischio, a seconda dei casi.
+L’articolo 21 del regolamento (CE) n. 765/2008 si applica alle misure di cui al secondo comma del presente paragrafo.
+2. Qualora ritengano che l’inadempienza non sia ristretta al territorio nazionale, le autorità di vigilanza del mercato informano la Commissione e gli altri Stati membri dei risultati della valutazione e dei provvedimenti che hanno chiesto all’operatore economico di prendere.
+3. L’operatore economico prende tutte le misure correttive opportune nei confronti del materiale elettrico interessato che ha messo a disposizione sull’intero mercato dell’Unione.
+4. Qualora l’operatore economico interessato non prenda le misure correttive adeguate entro il termine di cui al paragrafo 1, secondo comma, le autorità di vigilanza del mercato adottano tutte le misure provvisorie opportune per proibire o limitare la messa a disposizione del materiale elettrico sul loro mercato nazionale, per ritirarlo da tale mercato o per richiamarlo.
+Le autorità di vigilanza del mercato informano senza indugio la Commissione e gli altri Stati membri di tali misure.
+5. Le informazioni di cui al paragrafo 4, secondo comma, includono tutti i particolari disponibili, soprattutto i dati necessari all’identificazione del materiale elettrico non conforme, la sua origine, la natura della presunta non conformità e dei rischi connessi, la natura e la durata delle misure nazionali adottate, nonché gli argomenti espressi dall’operatore economico interessato. In particolare, le autorità di vigilanza del mercato indicano se l’inadempienza sia dovuta:
+a)
+alla non conformità del materiale elettrico agli obiettivi di sicurezza menzionati all’articolo 3 ed enunciati nell’allegato I relativi alla salute o alla sicurezza delle persone, degli animali domestici o dei beni; oppure
+b)
+alle carenze nelle norme armonizzate di cui all’articolo 12 o nelle norme internazionali o nazionali di cui agli articoli 13 e 14 che conferiscono la presunzione di conformità.
+6. Gli Stati membri diversi da quello che ha avviato la procedura a norma del presente articolo informano senza indugio la Commissione e gli altri Stati membri di tutti i provvedimenti adottati, di tutte le altre informazioni a loro disposizione sulla non conformità del materiale elettrico e, in caso di disaccordo con la misura nazionale adottata, delle loro obiezioni.
+7. Qualora, entro tre mesi dal ricevimento delle informazioni di cui al paragrafo 4, secondo comma, uno Stato membro o la Commissione non sollevino obiezioni contro la misura provvisoria presa da uno Stato membro, tale misura è ritenuta giustificata.
+8. Gli Stati membri garantiscono che siano adottate senza indugio le misure restrittive opportune in relazione al materiale elettrico in questione, quale il suo ritiro dal mercato.
+
+Art. 20 - Procedura di salvaguardia dell’Unione
+1. Se in esito alla procedura di cui all’articolo 19, paragrafi 3 e 4, sono sollevate obiezioni contro una misura assunta da uno Stato membro o qualora la Commissione ritenga che la misura nazionale sia contraria alla legislazione dell’Unione, la Commissione si consulta senza indugio con gli Stati membri e con l’operatore o gli operatori economici interessati e valuta la misura nazionale. In base ai risultati di tale valutazione, la Commissione determina mediante un atto di esecuzione se la misura nazionale sia giustificata o meno.
+La Commissione indirizza la propria decisione a tutti gli Stati membri e la comunica immediatamente a essi e all’operatore o agli operatori economici interessati.
+2. Se la misura nazionale è considerata giustificata, tutti gli Stati membri adottano le misure necessarie per garantire che il materiale elettrico non conforme sia ritirato dal mercato nazionale e ne informano la Commissione. Se la misura nazionale è considerata ingiustificata, lo Stato membro interessato la revoca.
+3. Se la misura nazionale è considerata giustificata e la non conformità del materiale elettrico è attribuita a una carenza delle norme armonizzate di cui all’articolo 19, paragrafo 5, lettera b), della presente direttiva, la Commissione applica la procedura di cui all’articolo 11 del regolamento (UE) n. 1025/2012.
+
+Art. 21 - Materiale elettrico conforme che presenta rischi
+1. Se uno Stato membro, dopo aver effettuato una valutazione ai sensi dell’articolo 19, paragrafo 1, ritiene il materiale elettrico, pur conforme alla presente direttiva, presenti un rischio per la salute o la sicurezza delle persone, degli animali domestici o dei beni, chiede all’operatore economico interessato di far sì che tale materiale elettrico, all’atto della sua immissione sul mercato, non presenti più tale rischio o che sia, a seconda dei casi, ritirato dal mercato o richiamato entro un periodo di tempo ragionevole, proporzionato alla natura del rischio.
+2. L’operatore economico garantisce che siano prese misure correttive nei confronti di tutti i materiali elettrici interessati da esso messi a disposizione sull’intero mercato dell’Unione.
+3. Lo Stato membro informa immediatamente la Commissione e gli altri Stati membri. Tali informazioni includono tutti i particolari disponibili, in particolare i dati necessari all’identificazione del materiale elettrico interessato, la sua origine e la catena di fornitura del prodotto, la natura dei rischi connessi, nonché la natura e la durata delle misure nazionali adottate.
+4. La Commissione avvia immediatamente consultazioni con gli Stati membri e l’operatore o gli operatori economici interessati e valuta le misure nazionali adottate. In base ai risultati della valutazione, la Commissione decide mediante atti di esecuzione se la misura nazionale sia giustificata o meno e propone, all’occorrenza, opportune misure.
+Gli atti di esecuzione di cui al presente paragrafo, primo comma, sono adottati secondo la procedura d’esame di cui all’articolo 23, paragrafo 2.
+Per motivi imperativi di urgenza debitamente giustificati connessi alla protezione della salute e della sicurezza delle persone, degli animali domestici o dei beni, la Commissione adotta atti di esecuzione immediatamente applicabili secondo la procedura di cui all’articolo 23, paragrafo 3.
+5. La Commissione indirizza la propria decisione a tutti gli Stati membri e la comunica immediatamente a essi e all’operatore o agli operatori economici interessati.
+
+Art. 22 - Non conformità formale
+1. Fatto salvo l’articolo 19, se uno Stato membro giunge a una delle seguenti conclusioni, chiede all’operatore economico interessato di porre fine allo stato di non conformità in questione:
+a)
+la marcatura CE è stata apposta in violazione dell’articolo 30 del regolamento (CE) n. 765/2008 o dell’articolo 17 della presente direttiva;
+b)
+la marcatura CE non è stata apposta;
+c)
+non è stata compilata la dichiarazione di conformità UE;
+d)
+non è stata compilata correttamente la dichiarazione di conformità UE;
+e)
+la documentazione tecnica non è disponibile o è incompleta;
+f)
+le informazioni di cui all’articolo 6, paragrafo 6, o all’articolo 8, paragrafo 3, sono assenti, false o incomplete;
+g)
+qualsiasi altra prescrizione amministrativa di cui all’articolo 6 o all’articolo 8 non è rispettata.
+2. Se la non conformità di cui al paragrafo 1 permane, lo Stato membro interessato provvede a limitare o proibire la messa a disposizione sul mercato del materiale elettrico o garantisce che sia richiamato o ritirato dal mercato.
+CAPO 5
+COMITATO E DISPOSIZIONI TRANSITORIE E FINALI
+
+Art. 23 - Procedura di comitato
+1. La Commissione è assistita dal comitato per il materiale elettrico. Esso è un comitato ai sensi del regolamento (UE) n. 182/2011.
+2. Nei casi in cui è fatto riferimento al presente paragrafo, si applica l’articolo 5 del regolamento (UE) n. 182/2011.
+3. Nei casi in cui è fatto riferimento al presente paragrafo, si applica l’articolo 8 del regolamento (UE) n. 182/2011 in combinato disposto con l’articolo 5.
+4. La Commissione consulta il comitato sulle questioni per le quali la consultazione di esperti del settore è richiesta a norma del regolamento (UE) n. 1025/2012 o di un’altra normativa dell’Unione.
+Il comitato può inoltre esaminare qualsiasi altra questione riguardante l’applicazione della presente direttiva che può essere sollevata dal suo presidente o da un rappresentante di uno Stato membro in conformità del suo regolamento interno.
+
+Art. 24 - Sanzioni
+Gli Stati membri stabiliscono le disposizioni in materia di sanzioni applicabili alle violazioni, da parte degli operatori economici, delle disposizioni di diritto nazionale adottate ai sensi della presente direttiva e prendono tutte le misure necessarie a garantirne l’applicazione. Tali disposizioni possono includere sanzioni penali in caso di violazioni gravi.
+Le sanzioni previste sono efficaci, proporzionate e dissuasive.
+
+Art. 25 - Disposizioni transitorie
+Gli Stati membri non ostacolano la messa a disposizione sul mercato di materiale elettrico rientrante nell’ambito di applicazione della direttiva 2006/95/CE e a essa conforme, immesso sul mercato anteriormente al 20 aprile 2016.
+
+Art. 26 - Recepimento
+1. Gli Stati membri adottano e pubblicano, entro il 19 aprile 2016, le disposizioni legislative, regolamentari e amministrative necessarie per conformarsi all’articolo 2, all’articolo 3, primo comma, all’articolo 4, agli articoli da 6 a 12, all’articolo 13, paragrafo 1, agli articoli da 14 a 25 e agli allegati II, III e IV. Essi comunicano immediatamente alla Commissione il testo di tali disposizioni.
+Essi applicano tali disposizioni a decorrere dal 20 aprile 2016.
+Le disposizioni adottate dagli Stati membri contengono un riferimento alla presente direttiva o sono corredate di tale riferimento all’atto della pubblicazione ufficiale. Esse recano altresì l’indicazione che, nelle disposizioni legislative, regolamentari e amministrative in vigore, i riferimenti alla direttiva abrogata dalla presente direttiva si intendono fatti a quest’ultima. Le modalità del riferimento e la formulazione dell’indicazione sono stabilite dagli Stati membri.
+2. Gli Stati membri comunicano alla Commissione il testo delle disposizioni fondamentali di diritto interno che adottano nel settore disciplinato dalla presente direttiva.
+
+Art. 27 - Abrogazione
+La direttiva 2006/95/CE è abrogata a decorrere dal 20 aprile 2016, fatti salvi gli obblighi degli Stati membri relativi ai termini di recepimento nel diritto interno e di applicazione delle direttive di cui all’allegato V.
+I riferimenti alla direttiva abrogata si intendono fatti alla presente direttiva e si leggono secondo la tavola di concordanza di cui all’allegato VI.
+
+Art. 28 - Entrata in vigore
+La presente direttiva entra in vigore il ventesimo giorno successivo alla pubblicazione nella Gazzetta ufficiale dell’Unione europea.
+L’articolo 1, l’articolo 3, secondo comma, l’articolo 5, l’articolo 13, paragrafi 2 e 3, e gli allegati I, V e VI si applicano a decorrere dal 20 aprile 2016.
+
+Art. 29 - Destinatari
+Gli Stati membri sono destinatari della presente direttiva.
+Fatto a Strasburgo, il 26 febbraio 2014
+Per il Parlamento europeo
+Il presidente
+M. SCHULZ
+Per il Consiglio
+Il presidente
+D. KOURKOULAS
+(1) GU C 181 del 21.6.2012, pag. 105.
+(2) Posizione del Parlamento europeo del 5 febbraio 2014 (non ancora pubblicata nella Gazzetta ufficiale) e decisione del Consiglio 20 febbraio 2014.
+(3) GU L 374 del 27.12.2006, pag. 10. La direttiva 2006/95/CE è la codificazione della direttiva 73/23/CEE del Consiglio, del 19 febbraio 1973, concernente il ravvicinamento delle legislazioni degli Stati membri relative al materiale elettrico destinato ad essere utilizzato entro taluni limiti di tensione (GU L 77 del 26.3.1973, pag. 29).
+(4) GU L 218 del 13.8.2008, pag. 30.
+(5) GU L 218 del 13.8.2008, pag. 82.
+(6) GU L 316 del 14.11.2012, pag. 12.
+(7) Adottata con decisione 2010/48/CE del Consiglio, del 26 novembre 2009, relativa alla conclusione, da parte della Comunità europea, della Convenzione delle Nazioni Unite sui diritti delle persone con disabilità (GU L 23 del 27.1.2010, pag. 35).
+(8) GU L 55 del 28.2.2011, pag. 13.
+ALLEGATO I
+ELEMENTI PRINCIPALI DEGLI OBIETTIVI DI SICUREZZA DEL MATERIALE ELETTRICO DESTINATO A ESSERE ADOPERATO ENTRO TALUNI LIMITI DI TENSIONE
+1. Requisiti generali
+a)
+Le caratteristiche essenziali del materiale elettrico, la cui conoscenza e osservanza sono indispensabili per un impiego conforme alla destinazione ed esente da pericolo, sono indicate sul materiale elettrico stesso oppure, qualora ciò non sia possibile, su un documento che l’accompagna;
+b)
+il materiale elettrico e le sue parti costitutive sono costruiti in modo da poter essere assemblati e collegati in maniera sicura ed adeguata;
+c)
+il materiale elettrico è progettato e fabbricato in modo da assicurare la protezione dai pericoli citati ai punti 2 e 3, sempre che esso sia adoperato in conformità della sua destinazione e osservando le norme di manutenzione.
+2. Protezione dai pericoli che possono derivare dal materiale elettrico
+In conformità del punto 1, sono previste misure di carattere tecnico affinché:
+a)
+le persone e gli animali domestici siano adeguatamente protetti dal pericolo di lesioni fisiche o altri danni che possono derivare da contatti diretti o indiretti;
+b)
+non possano prodursi sovratemperature, archi elettrici o radiazioni che possano causare un pericolo;
+c)
+le persone, gli animali domestici e i beni siano adeguatamente protetti dai pericoli di natura non elettrica che, come insegna l’esperienza, possono derivare dal materiale elettrico;
+d)
+l’isolamento sia proporzionato alle sollecitazioni prevedibili.
+3. Protezione dai pericoli dovuti all’influenza di fattori esterni sul materiale elettrico
+In conformità del punto 1, sono previste misure di ordine tecnico affinché il materiale elettrico:
+a)
+presenti le caratteristiche meccaniche richieste in modo da non causare pericolo alle persone, agli animali domestici e ai beni;
+b)
+sia resistente a fenomeni di natura non meccanica nelle condizioni ambientali previste, in modo da non causare pericolo alle persone, agli animali domestici e ai beni;
+c)
+nelle condizioni di sovraccarico prevedibili, non causi pericolo alle persone, agli animali domestici e ai beni.
+ALLEGATO II
+MATERIALI E FENOMENI ESCLUSI DALL’AMBITO DI APPLICAZIONE DELLA PRESENTE DIRETTIVA
+Materiali elettrici destinati ad essere usati in ambienti esposti a pericoli di esplosione.
+Materiali elettrici per radiologia e uso clinico.
+Parti elettriche di ascensori e montacarichi.
+Contatori elettrici.
+Prese di corrente (basi e spine) a uso domestico.
+Dispositivi di alimentazione di recinti elettrici.
+Disturbi radioelettrici.
+Materiali elettrici speciali, destinati ad essere usati sulle navi o sugli aeromobili e per le ferrovie, conformi alle disposizioni di sicurezza stabilite da organismi internazionali cui partecipano gli Stati membri.
+Kit di valutazione su misura per professionisti, destinati ad essere utilizzati unicamente in strutture di ricerca e sviluppo a tali fini.
+ALLEGATO III
+MODULO A
+Controllo interno della produzione
+1. Il controllo interno della produzione è la procedura di valutazione della conformità con cui il fabbricante ottempera agli obblighi di cui ai punti 2, 3 e 4 e si accerta e dichiara, sotto la sua esclusiva responsabilità, che il materiale elettrico interessato soddisfa le prescrizioni della presente direttiva ad esso applicabili.
+2. Documentazione tecnica
+Il fabbricante compila la documentazione tecnica. La documentazione permette di valutare la conformità del materiale elettrico ai requisiti pertinenti e comprende un’analisi e una valutazione adeguate dei rischi. La documentazione tecnica precisa le prescrizioni applicabili e include, se necessario ai fini della valutazione, il progetto, la fabbricazione e il funzionamento del materiale elettrico. La documentazione tecnica contiene, laddove applicabile, almeno gli elementi seguenti:
+a)
+una descrizione generale del materiale elettrico;
+b)
+i disegni di progettazione e fabbricazione, nonché gli schemi di componenti, sottounità, circuiti ecc.;
+c)
+le descrizioni e le spiegazioni necessarie alla comprensione di tali disegni e schemi e del funzionamento del materiale elettrico;
+d)
+un elenco delle norme armonizzate, applicate completamente o in parte, i cui riferimenti siano stati pubblicati nella Gazzetta ufficiale dell’Unione europea o delle norme internazionali o nazionali di cui agli articoli 13 e 14, e, qualora non siano state applicate tali norme armonizzate o tali norme internazionali o nazionali, le descrizioni delle soluzioni adottate per soddisfare gli obiettivi di sicurezza della presente direttiva, compreso un elenco delle altre pertinenti specifiche tecniche applicate. In caso di applicazione parziale delle norme armonizzate o delle norme internazionali o nazionali di cui agli articoli 13 e 14, la documentazione tecnica specifica le parti che sono state applicate;
+e)
+i risultati dei calcoli di progettazione realizzati, degli esami effettuati ecc.; e
+f)
+le relazioni sulle prove effettuate.
+3. Produzione
+Il fabbricante prende tutte le misure necessarie affinché il processo di fabbricazione e il relativo controllo assicurino la conformità del materiale elettrico fabbricato alla documentazione tecnica di cui al punto 2 e alle prescrizioni della presente direttiva a esso applicabili.
+4. Marcatura CE e dichiarazione di conformità UE
+4.1.
+Il fabbricante appone la marcatura CE su ogni singolo materiale elettrico conforme alle prescrizioni applicabili della presente direttiva.
+4.2.
+Il fabbricante compila una dichiarazione scritta di conformità UE per ogni modello del prodotto che, insieme alla documentazione tecnica, tiene a disposizione delle autorità nazionali di vigilanza del mercato per dieci anni dalla data in cui il materiale elettrico è stato immesso sul mercato. La dichiarazione di conformità UE identifica il materiale elettrico per cui è stata compilata. Una copia della dichiarazione di conformità UE è messa a disposizione delle autorità di vigilanza del mercato su richiesta.
+Una copia della dichiarazione di conformità UE è messa a disposizione delle autorità di vigilanza del mercato su richiesta.
+5. Rappresentante autorizzato
+Gli obblighi del fabbricante previsti al punto 4 possono essere adempiuti dal suo rappresentante autorizzato, a nome del fabbricante e sotto la sua responsabilità, purché siano specificati nel mandato.
+ALLEGATO IV
+DICHIARAZIONE DI CONFORMITÀ UE (N. XXXX) (1)
+1.
+Modello di prodotto/prodotto (numero di prodotto, tipo, lotto o serie):
+2.
+Nome e indirizzo del fabbricante o del suo rappresentante autorizzato:
+3.
+La presente dichiarazione di conformità è rilasciata sotto la responsabilità esclusiva del fabbricante.
+4.
+Oggetto della dichiarazione (identificazione del materiale elettrico che ne consenta la rintracciabilità; può comprendere un’immagine a colori di chiarezza sufficiente se necessario per l’identificazione del materiale elettrico):
+5.
+L’oggetto della dichiarazione di cui sopra è conforme alla pertinente normativa di armonizzazione dell’Unione:
+6.
+Riferimento alle pertinenti norme armonizzate utilizzate o riferimenti alle altre specifiche tecniche in relazione alle quali è dichiarata la conformità:
+7.
+Informazioni supplementari: Firmato a nome e per conto di: (luogo e data del rilascio): (nome, funzione) (firma):
+Firmato a nome e per conto di:
+(luogo e data del rilascio):
+(nome, funzione) (firma):
+(1) L’assegnazione di un numero, da parte del fabbricante, alla dichiarazione di conformità è opzionale.
+ALLEGATO V
+Termini di recepimento nel diritto interno e date di applicazione delle direttive di cui all’allegato V, parte B, della direttiva 2006/95/CE
+(di cui all’articolo 27)
+Direttiva
+Termine di recepimento
+Data di applicazione
+73/23/CEE
+21 agosto 1974 (1)
+—
+93/68/CEE
+1o luglio 1994
+1o gennaio 1995 (2)
+(1) Nel caso della Danimarca il termine è stato prorogato di cinque anni, vale a dire fino al 21 febbraio 1978. Cfr. articolo 13, paragrafo 1, della direttiva 73/23/CEE.
+(2) Gli Stati membri dovevano consentire fino al 1o gennaio 1997 l’immissione sul mercato e la messa in servizio dei prodotti conformi ai sistemi di marcatura vigenti anteriormente al 1o gennaio 1995. Cfr. articolo 14, paragrafo 2, della direttiva 93/68/CEE.
+ALLEGATO VI
+TAVOLA DI CONCORDANZA
+Direttiva 2006/95/CE
+Presente direttiva
+
+Art. 1 - Articolo 1, secondo comma
+Articolo 1, secondo comma
+
+Art. 2
+
+Art. 3
+
+Art. 4
+
+Art. 5
+
+Art. 12
+
+Art. 6
+
+Art. 13
+
+Art. 7
+
+Art. 14 - Articolo 8, paragrafo 1
+Articolo 8, paragrafo 1
+Articoli 16 e 17
+Articolo 8, paragrafo 2
+—
+Articolo 8, paragrafo 3
+—
+
+Art. 9 - Articoli da 18 a 20
+Articoli da 18 a 20
+
+Art. 10 - Articoli 16 e 17
+Articoli 16 e 17
+
+Art. 11 - —
+—
+
+Art. 12 - —
+—
+
+Art. 13 - Articolo 26, paragrafo 2
+Articolo 26, paragrafo 2
+
+Art. 14
+
+Art. 27
+
+Art. 15
+
+Art. 28 - Allegato I
+Allegato I
+Allegato II
+Allegato III
+Articoli 15 e 16 e allegato IV
+Allegato IV
+Allegato III
+Allegato V
+DICHIARAZIONE DEL PARLAMENTO EUROPEO
+Il Parlamento europeo ritiene che le commissioni possano essere considerate comitati di «comitatologia» ai sensi dell'allegato I dell'accordo quadro sulle relazioni tra il Parlamento europeo e la Commissione europea, unicamente se e nella misura in cui tali commissioni nelle loro riunioni discutono di atti di esecuzione ai sensi del regolamento (UE) n. 182/2011. Le riunioni delle commissioni rientrano quindi nell'ambito di applicazione del punto 15 dell'accordo quadro se e nella misura in cui vengono discussi altri temi.
