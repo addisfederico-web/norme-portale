@@ -1,5 +1,20 @@
 {
- "_ultimo_controllo": "2026-12-20T12:23:31+00:00",
+ "_ultimo_controllo": "2026-12-20T12:35:34+00:00",
+ "accordo_attrezzature_2012": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 28661,
+  "codice_redazionale": "12A02668",
+  "controllato": "2026-12-20",
+  "data_gu": "2012-03-12",
+  "eli": "https://www.gazzettaufficiale.it/eli/id/2012/03/12/12A02668/sg",
+  "fonte": "2012-03-12 12A02668",
+  "formato": "gu-pdf",
+  "pdf": "https://www.gazzettaufficiale.it/eli/gu/2012/03/12/60/so/47/sg/pdf",
+  "sha256": "0ed862e05d88f65f9d1b2ece90d05682855d2b2a861ecc4bb658b6c5d42489e9",
+  "tema": "sicurezza, cantieri",
+  "tipo": "gazzetta",
+  "titolo": "Accordo Stato-Regioni 22 febbraio 2012, abilitazione all'uso di macchine movimento terra e altre attrezzature"
+ },
  "acustica_447_1995": {
   "aggiornato": "2026-12-20",
   "caratteri": 58557,
@@ -13,6 +28,9 @@
   "tema": "acustica",
   "tipo": "normattiva",
   "titolo": "Legge quadro sull'inquinamento acustico (L. 447/1995)"
+ },
+ "acustica_dpcm_1997": {
+  "ultimo_errore": "2026-12-20"
  },
  "affitti_brevi_50_2017": {
   "aggiornato": "2026-12-20",
@@ -66,6 +84,9 @@
   "tema": "amianto",
   "tipo": "normattiva",
   "titolo": "Cessazione dell'impiego dell'amianto (L. 257/1992)"
+ },
+ "amianto_dm_1994": {
+  "ultimo_errore": "2026-12-20"
  },
  "amministratori_dm_140_2014": {
   "aggiornato": "2026-12-20",
@@ -583,7 +604,19 @@
   "titolo": "Disciplina dei mediatori (L. 39/1989)"
  },
  "ntc_2018": {
-  "ultimo_errore": "2026-12-20"
+  "aggiornato": "2026-12-20",
+  "caratteri": 1354487,
+  "codice_redazionale": "18A00716",
+  "controllato": "2026-12-20",
+  "data_gu": "2018-02-20",
+  "eli": "https://www.gazzettaufficiale.it/eli/id/2018/02/20/18A00716/sg",
+  "fonte": "2018-02-20 18A00716",
+  "formato": "gu-pdf",
+  "pdf": "https://www.gazzettaufficiale.it/eli/gu/2018/02/20/42/so/8/sg/pdf",
+  "sha256": "294061ef982f5141ac6447519cb37f819296bde7e0474466ce96d1cf2023f5c6",
+  "tema": "edilizia, strutture",
+  "tipo": "gazzetta",
+  "titolo": "Norme tecniche per le costruzioni (D.M. 17 gennaio 2018)"
  },
  "patente_crediti_dm_132_2024": {
   "aggiornato": "2026-12-20",
@@ -724,6 +757,21 @@
   "tema": "pulizie, disinfestazioni",
   "tipo": "normattiva",
   "titolo": "Regolamento delle imprese di pulizia e disinfestazione (D.M. 274/1997)"
+ },
+ "requisiti_minimi_2015": {
+  "aggiornato": "2026-12-20",
+  "caratteri": 283896,
+  "codice_redazionale": "15A05198",
+  "controllato": "2026-12-20",
+  "data_gu": "2015-07-15",
+  "eli": "https://www.gazzettaufficiale.it/eli/id/2015/07/15/15A05198/sg",
+  "fonte": "2015-07-15 15A05198",
+  "formato": "gu-pdf",
+  "pdf": "https://www.gazzettaufficiale.it/eli/gu/2015/07/15/162/so/39/sg/pdf",
+  "sha256": "894f4078a3004fb50cdf4c964131c3b96d696ab3d85fd320fa9ffe023351d8e3",
+  "tema": "energia",
+  "tipo": "gazzetta",
+  "titolo": "Requisiti minimi di prestazione energetica degli edifici (D.M. 26 giugno 2015)"
  },
  "rilancio_34_2020": {
   "aggiornato": "2026-12-19",
@@ -1004,10 +1052,28 @@
   "titolo": "Regolamento (UE) 2017/1369 sull'etichettatura energetica"
  },
  "ue_fgas_2024_573": {
-  "ultimo_errore": "2026-12-20"
+  "aggiornato": "2026-12-20",
+  "caratteri": 253696,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32024R0573",
+  "fonte": "32024R0573",
+  "formato": "eurlex-html",
+  "sha256": "a7057c8d26323b0c4975dd78ce59cbdfc77bc9bbe7fb4876dbfa58d7ff6621e9",
+  "tema": "impianti",
+  "tipo": "eurlex",
+  "titolo": "Regolamento (UE) 2024/573 sui gas fluorurati"
  },
  "ue_fgas_certificazione_2015_2067": {
-  "ultimo_errore": "2026-12-20"
+  "aggiornato": "2026-12-20",
+  "caratteri": 31439,
+  "controllato": "2026-12-20",
+  "eli": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32015R2067",
+  "fonte": "32015R2067",
+  "formato": "eurlex-html",
+  "sha256": "9801044e5cb7d80e9409f1c168aa8f8d5b668e3a394d6f26be82ab235a074dd0",
+  "tema": "impianti",
+  "tipo": "eurlex",
+  "titolo": "Regolamento di esecuzione (UE) 2015/2067, certificazione F-gas per refrigerazione e pompe di calore"
  },
  "ue_gdpr_2016_679": {
   "aggiornato": "2026-12-20",
