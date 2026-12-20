@@ -351,8 +351,9 @@ def main() -> int:
             print(f"  CAMBIATO: articoli {', '.join(cambiati[:20]) or '(intestazione)'}")
         else:
             print(f"  salvato ({len(testo)} caratteri)")
-    if nuove_modifiche:
-        nuovo_file = not MODIFICHE.exists()
+    # modifiche.csv c'è sempre, anche vuoto: chi lo legge (notizie-portale) non riceve un 404
+    nuovo_file = not MODIFICHE.exists()
+    if nuove_modifiche or nuovo_file:
         with MODIFICHE.open("a", encoding="utf-8", newline="") as fh:
             w = csv.writer(fh, delimiter=";")
             if nuovo_file:
