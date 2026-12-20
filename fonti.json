@@ -60,9 +60,7 @@
   "cin_affitti_brevi_145_2023": {"titolo": "Codice identificativo nazionale (CIN) degli affitti brevi, art. 13-ter (D.L. 145/2023)", "urn": "urn:nir:stato:decreto.legge:2023-10-18;145", "tema": "locazioni, affitti brevi"},
   "privacy_196_2003": {"titolo": "Codice della privacy (D.Lgs. 196/2003)", "urn": "urn:nir:stato:decreto.legislativo:2003-06-30;196", "tema": "privacy"},
   "intelligenza_artificiale_132_2025": {"titolo": "Disposizioni in materia di intelligenza artificiale (L. 132/2025)", "urn": "urn:nir:stato:legge:2025-09-23;132", "tema": "IA"},
-  "patente_crediti_dm_132_2024": {"titolo": "Regolamento della patente a crediti (D.M. 132/2024)", "urn": "urn:nir:ministero.lavoro.e.politiche.sociali:decreto:2024-09-18;132", "tema": "sicurezza, cantieri"},
-  "acustica_dpcm_1997": {"titolo": "Requisiti acustici passivi degli edifici (D.P.C.M. 5 dicembre 1997)", "urn": "urn:nir:presidente.consiglio.ministri:decreto:1997-12-05", "tema": "acustica"},
-  "amianto_dm_1994": {"titolo": "Metodologie tecniche per la bonifica dell'amianto negli edifici (D.M. 6 settembre 1994)", "urn": "urn:nir:ministero.sanita:decreto:1994-09-06", "tema": "amianto"}
+  "patente_crediti_dm_132_2024": {"titolo": "Regolamento della patente a crediti (D.M. 132/2024)", "urn": "urn:nir:ministero.lavoro.e.politiche.sociali:decreto:2024-09-18;132", "tema": "sicurezza, cantieri"}
  },
  "gazzetta": {
   "ntc_2018": {"titolo": "Norme tecniche per le costruzioni (D.M. 17 gennaio 2018)", "data_gu": "2018-02-20", "codice": "18A00716", "tema": "edilizia, strutture"},
@@ -95,7 +93,9 @@
  },
  "documenti": {
   "dm_canone_concordato_2017": {"titolo": "D.M. 16 gennaio 2017, criteri degli accordi territoriali e tipi di contratto (canone concordato)", "url": "https://www.mit.gov.it/nfsmitgov/files/media/normativa/2018-02/Decreto%20interministeriale%20n.%2015%20del%2016.01.2017.pdf", "tema": "locazioni"},
-  "albo_gestori_delibera_amianto_2004": {"titolo": "Delibera n. 1 del 30 marzo 2004 dell'Albo Gestori Ambientali, iscrizione in categoria 10 (amianto)", "url": "https://mase.gov.it/sites/default/files/archivio/allegati/alb_gest_amb/delibere/delibera_30_03_2004_01.pdf", "tema": "amianto"}
+  "albo_gestori_delibera_amianto_2004": {"titolo": "Delibera n. 1 del 30 marzo 2004 dell'Albo Gestori Ambientali, iscrizione in categoria 10 (amianto)", "url": "https://mase.gov.it/sites/default/files/archivio/allegati/alb_gest_amb/delibere/delibera_30_03_2004_01.pdf", "tema": "amianto"},
+  "acustica_dpcm_1997": {"titolo": "Requisiti acustici passivi degli edifici (D.P.C.M. 5 dicembre 1997)", "url": "https://ambiente.regione.emilia-romagna.it/it/aria-rumore-elettrosmog/normativa/norme-inquinamento-acustico/norme-nazionali/DPCM_5_12_97.pdf", "tema": "acustica"},
+  "amianto_dm_1994": {"titolo": "Metodologie tecniche per la bonifica dell'amianto negli edifici (D.M. 6 settembre 1994)", "url": "https://www.sanita.puglia.it/documents/20182/0/04_D.M._06.09.94+con+allegati.pdf/d447e740-568c-4c02-a808-7f64698d25f4", "tema": "amianto"}
  },
  "_da_aggiungere_come_documento": {
   "_nota": "Atti che non sono su Normattiva o di cui non abbiamo ancora l'URN certo: vanno in 'documenti' con l'indirizzo del PDF ufficiale (Gazzetta Ufficiale o sito del ministero o ente).",

@@ -1,19 +1,5 @@
 {
  "_ultimo_controllo": "2026-12-20T12:23:31+00:00",
- "accordo_attrezzature_2012": {
-  "aggiornato": "2026-12-20",
-  "caratteri": 1077,
-  "codice_redazionale": "12A02668",
-  "controllato": "2026-12-20",
-  "data_gu": "2012-03-12",
-  "eli": "https://www.gazzettaufficiale.it/eli/id/2012/03/12/12A02668/sg",
-  "fonte": "2012-03-12 12A02668",
-  "formato": "gu-html",
-  "sha256": "694bfe454fdeecbfba0694e5bd245683c2b372b339618f416843aef803dc31ea",
-  "tema": "sicurezza, cantieri",
-  "tipo": "gazzetta",
-  "titolo": "Accordo Stato-Regioni 22 febbraio 2012, abilitazione all'uso di macchine movimento terra e altre attrezzature"
- },
  "acustica_447_1995": {
   "aggiornato": "2026-12-20",
   "caratteri": 58557,
@@ -27,9 +13,6 @@
   "tema": "acustica",
   "tipo": "normattiva",
   "titolo": "Legge quadro sull'inquinamento acustico (L. 447/1995)"
- },
- "acustica_dpcm_1997": {
-  "ultimo_errore": "2026-12-20"
  },
  "affitti_brevi_50_2017": {
   "aggiornato": "2026-12-20",
@@ -83,9 +66,6 @@
   "tema": "amianto",
   "tipo": "normattiva",
   "titolo": "Cessazione dell'impiego dell'amianto (L. 257/1992)"
- },
- "amianto_dm_1994": {
-  "ultimo_errore": "2026-12-20"
  },
  "amministratori_dm_140_2014": {
   "aggiornato": "2026-12-20",
@@ -744,20 +724,6 @@
   "tema": "pulizie, disinfestazioni",
   "tipo": "normattiva",
   "titolo": "Regolamento delle imprese di pulizia e disinfestazione (D.M. 274/1997)"
- },
- "requisiti_minimi_2015": {
-  "aggiornato": "2026-12-20",
-  "caratteri": 560,
-  "codice_redazionale": "15A05198",
-  "controllato": "2026-12-20",
-  "data_gu": "2015-07-15",
-  "eli": "https://www.gazzettaufficiale.it/eli/id/2015/07/15/15A05198/sg",
-  "fonte": "2015-07-15 15A05198",
-  "formato": "gu-html",
-  "sha256": "af5627c1d221ce9cca287f6247d468ceeeba0b5a916707cb92d3c1cced2311c5",
-  "tema": "energia",
-  "tipo": "gazzetta",
-  "titolo": "Requisiti minimi di prestazione energetica degli edifici (D.M. 26 giugno 2015)"
  },
  "rilancio_34_2020": {
   "aggiornato": "2026-12-19",

@@ -153,12 +153,14 @@ def scarica_normattiva(urn: str) -> tuple[str, dict] | None:
 
 
 # ------------------------------------------------------------------ documenti PDF
-def scarica_pdf(url: str) -> tuple[str, dict] | None:
-    r = get(url, timeout=300)
-    if r is None or r.content[:4] != b"%PDF":
-        return None
+def scarica_pdf(url: str, contenuto: bytes | None = None) -> tuple[str, dict] | None:
+    if contenuto is None:
+        r = get(url, timeout=300)
+        if r is None or r.content[:4] != b"%PDF":
+            return None
+        contenuto = r.content
     with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
-        f.write(r.content)
+        f.write(contenuto)
         f.flush()
         t = subprocess.run(["pdftotext", "-layout", f.name, "-"], capture_output=True, timeout=600).stdout \
             .decode("utf-8", "replace")
@@ -186,33 +188,44 @@ def html_in_testo(html: bytes) -> list[str]:
 
 
 def scarica_gu(data_gu: str, cod: str) -> tuple[str, dict] | None:
-    """Testo originale dell'atto come pubblicato in Gazzetta (pagina di dettaglio e articoli collegati)."""
+    """Testo originale dell'atto come pubblicato in Gazzetta: legge la pagina di dettaglio e scarica il PDF
+    ufficiale ("Formato Grafico PDF"); se non c'è, usa il testo degli articoli della pagina."""
     url = (f"{GU}/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta={data_gu}"
            f"&atto.codiceRedazionale={cod}&elenco30giorni=false")
     r = get(url)
     if r is None:
+        print("  pagina della Gazzetta non raggiungibile")
         return None
     root = etree.fromstring(r.content, etree.HTMLParser(recover=True, encoding="utf-8"))
-    corpo = root.xpath("//*[@id='testa_atto' or contains(@class,'dettaglio_atto') or contains(@class,'corpo')]")
+    meta = {"data_gu": data_gu, "codice_redazionale": cod,
+            "eli": f"{GU}/eli/id/{data_gu.replace('-', '/')}/{cod}/sg"}
+    link = []
+    for el in root.iter("a"):
+        h = el.get("href") or ""
+        t = " ".join("".join(el.itertext()).split()).lower()
+        if "pdf" in h.lower() or "pdf" in t:
+            link.append(h if h.startswith("http") else GU + (h if h.startswith("/") else "/" + h))
+    for u in dict.fromkeys(link):
+        rp = get(u, timeout=300)
+        if rp is not None and rp.content[:4] == b"%PDF":
+            ris = scarica_pdf(u, rp.content)
+            if ris:
+                return ris[0], {**meta, "formato": "gu-pdf", "pdf": u}
     pagine = [r.content]
-    visti = set()
-    for a in root.xpath("//a[contains(@href,'caricaArticolo') or contains(@href,'caricaPdf')]/@href"):
-        if "caricaArticolo" in a and a not in visti and len(visti) < 400:
-            visti.add(a)
-            ra = get(a if a.startswith("http") else GU + a)
-            if ra is not None:
-                pagine.append(ra.content)
+    for h in dict.fromkeys(root.xpath("//a[contains(@href,'caricaArticolo')]/@href")):
+        ra = get(h if h.startswith("http") else GU + h)
+        if ra is not None:
+            pagine.append(ra.content)
     righe: list[str] = []
     for pg in pagine:
         for x in html_in_testo(pg):
             if not righe or righe[-1] != x:
                 righe.append(x)
-    testo = "\n".join(righe)
-    testo = re.sub(r"\n{3,}", "\n\n", testo).strip() + "\n"
-    if len(testo) < 500 or not corpo and "Art" not in testo:
+    testo = re.sub(r"\n{3,}", "\n\n", "\n".join(righe)).strip() + "\n"
+    if len(testo) < 3000:
+        print(f"  testo della Gazzetta troppo corto ({len(testo)} caratteri); link PDF trovati: {len(link)}")
         return None
-    return testo, {"data_gu": data_gu, "codice_redazionale": cod, "formato": "gu-html",
-                   "eli": f"{GU}/eli/id/{data_gu.replace('-', '/')}/{cod}/sg"}
+    return testo, {**meta, "formato": "gu-html"}
 
 
 # ------------------------------------------------------------------ EUR-Lex (diritto dell'Unione)
@@ -221,8 +234,23 @@ EURLEX = "https://eur-lex.europa.eu"
 
 def scarica_eurlex(celex: str) -> tuple[str, dict] | None:
     """Testo in italiano dell'atto UE (versione pubblicata in GUUE) da EUR-Lex."""
-    r = get(f"{EURLEX}/legal-content/IT/TXT/HTML/?uri=CELEX:{celex}")
-    if r is None or b"<html" not in r.content[:2000].lower():
+    r = None
+    for u in (f"{EURLEX}/legal-content/IT/TXT/HTML/?uri=CELEX:{celex}",
+              f"{EURLEX}/legal-content/IT/TXT/?uri=CELEX:{celex}"):
+        for n in range(3):
+            time.sleep(3 + 10 * n)
+            try:
+                x = S.get(u, timeout=180)
+            except requests.RequestException as e:
+                print(f"  errore {str(e)[:100]}")
+                continue
+            if x.status_code == 200 and b"Articolo" in x.content:
+                r = x
+                break
+            print(f"  EUR-Lex risponde {x.status_code} ({len(x.content)} byte)")
+        if r is not None:
+            break
+    if r is None:
         return None
     righe = []
     for x in html_in_testo(r.content):
