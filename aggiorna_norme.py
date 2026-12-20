@@ -167,6 +167,79 @@ def scarica_pdf(url: str) -> tuple[str, dict] | None:
     return (t, {"formato": "pdf"}) if len(t) > 300 else None
 
 
+# ------------------------------------------------------------------ Gazzetta Ufficiale (atti fuori da Normattiva)
+GU = "https://www.gazzettaufficiale.it"
+
+
+def html_in_testo(html: bytes) -> list[str]:
+    root = etree.fromstring(html, etree.HTMLParser(recover=True, encoding="utf-8"))
+    for el in root.xpath("//script|//style|//noscript|//header|//footer|//nav"):
+        el.getparent().remove(el)
+    righe = []
+    for el in root.iter("p", "h1", "h2", "h3", "h4", "li", "pre", "td", "div"):
+        if el.tag == "div" and any(isinstance(f.tag, str) for f in el):
+            continue
+        t = " ".join("".join(el.itertext()).split())
+        if t:
+            righe.append(t)
+    return righe
+
+
+def scarica_gu(data_gu: str, cod: str) -> tuple[str, dict] | None:
+    """Testo originale dell'atto come pubblicato in Gazzetta (pagina di dettaglio e articoli collegati)."""
+    url = (f"{GU}/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta={data_gu}"
+           f"&atto.codiceRedazionale={cod}&elenco30giorni=false")
+    r = get(url)
+    if r is None:
+        return None
+    root = etree.fromstring(r.content, etree.HTMLParser(recover=True, encoding="utf-8"))
+    corpo = root.xpath("//*[@id='testa_atto' or contains(@class,'dettaglio_atto') or contains(@class,'corpo')]")
+    pagine = [r.content]
+    visti = set()
+    for a in root.xpath("//a[contains(@href,'caricaArticolo') or contains(@href,'caricaPdf')]/@href"):
+        if "caricaArticolo" in a and a not in visti and len(visti) < 400:
+            visti.add(a)
+            ra = get(a if a.startswith("http") else GU + a)
+            if ra is not None:
+                pagine.append(ra.content)
+    righe: list[str] = []
+    for pg in pagine:
+        for x in html_in_testo(pg):
+            if not righe or righe[-1] != x:
+                righe.append(x)
+    testo = "\n".join(righe)
+    testo = re.sub(r"\n{3,}", "\n\n", testo).strip() + "\n"
+    if len(testo) < 500 or not corpo and "Art" not in testo:
+        return None
+    return testo, {"data_gu": data_gu, "codice_redazionale": cod, "formato": "gu-html",
+                   "eli": f"{GU}/eli/id/{data_gu.replace('-', '/')}/{cod}/sg"}
+
+
+# ------------------------------------------------------------------ EUR-Lex (diritto dell'Unione)
+EURLEX = "https://eur-lex.europa.eu"
+
+
+def scarica_eurlex(celex: str) -> tuple[str, dict] | None:
+    """Testo in italiano dell'atto UE (versione pubblicata in GUUE) da EUR-Lex."""
+    r = get(f"{EURLEX}/legal-content/IT/TXT/HTML/?uri=CELEX:{celex}")
+    if r is None or b"<html" not in r.content[:2000].lower():
+        return None
+    righe = []
+    for x in html_in_testo(r.content):
+        m = re.match(r"^Articolo\s+(\d+(?:\s*(?:bis|ter|quater))?)\s*$", x)
+        x = f"Art. {m.group(1)}" if m else x
+        if righe and re.fullmatch(r"Art\. \S+", righe[-1]) and not x.startswith("Art.") and len(x) < 200:
+            righe[-1] = f"{righe[-1]} - {x}"
+            continue
+        if not righe or righe[-1] != x:
+            righe.append(x)
+    testo = "\n".join(righe)
+    testo = re.sub(r"\n(Art\. )", r"\n\n\1", testo).strip() + "\n"
+    if len(testo) < 500:
+        return None
+    return testo, {"formato": "eurlex-html", "eli": f"{EURLEX}/legal-content/IT/TXT/?uri=CELEX:{celex}"}
+
+
 # ------------------------------------------------------------------ confronto e salvataggio
 RE_ART = re.compile(r"^Art\.?\s*([0-9]+(?:[- ]?(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies))?)",
                     re.I)
@@ -194,6 +267,8 @@ def articoli_cambiati(vecchio: str, nuovo: str) -> list[str]:
 def main() -> int:
     fonti = json.loads((BASE / "fonti.json").read_text(encoding="utf-8"))
     tutte = {**{k: {**v, "tipo": "normattiva"} for k, v in fonti["normattiva"].items()},
+             **{k: {**v, "tipo": "gazzetta"} for k, v in fonti.get("gazzetta", {}).items()},
+             **{k: {**v, "tipo": "eurlex"} for k, v in fonti.get("eurlex", {}).items()},
              **{k: {**v, "tipo": "documento"} for k, v in fonti.get("documenti", {}).items()}}
     scelte = sys.argv[1:] or list(tutte)
     stato = json.loads(STATO.read_text(encoding="utf-8")) if STATO.exists() else {}
@@ -203,7 +278,14 @@ def main() -> int:
         f = tutte[chiave]
         print(f"== {f['titolo']}", flush=True)
         try:
-            ris = scarica_normattiva(f["urn"]) if f["tipo"] == "normattiva" else scarica_pdf(f["url"])
+            if f["tipo"] == "normattiva":
+                ris = scarica_normattiva(f["urn"])
+            elif f["tipo"] == "gazzetta":
+                ris = scarica_gu(f["data_gu"], f["codice"])
+            elif f["tipo"] == "eurlex":
+                ris = scarica_eurlex(f["celex"])
+            else:
+                ris = scarica_pdf(f["url"])
         except Exception as e:
             print(f"  errore: {e}")
             ris = None
@@ -221,11 +303,18 @@ def main() -> int:
             continue
         vecchio = path.read_text(encoding="utf-8") if path.exists() else ""
         cambiati = articoli_cambiati(vecchio, testo) if vecchio else []
-        intestazione = (f"# {f['titolo']}\n# Fonte: {('Normattiva, testo vigente al ' + OGGI.isoformat()) if f['tipo'] == 'normattiva' else f['url']}\n"
-                        f"# Il testo di Normattiva non ha valore ufficiale: fa fede la Gazzetta Ufficiale.\n\n")
+        fonte_txt = {"normattiva": "Normattiva, testo vigente al " + OGGI.isoformat(),
+                     "gazzetta": "Gazzetta Ufficiale, testo originale pubblicato il " + f.get("data_gu", ""),
+                     "eurlex": "EUR-Lex, testo pubblicato nella Gazzetta ufficiale dell'Unione europea (CELEX "
+                               + f.get("celex", "") + ")"}.get(f["tipo"], f.get("url", ""))
+        avviso = {"normattiva": "Il testo di Normattiva non ha valore ufficiale: fa fede la Gazzetta Ufficiale.",
+                  "gazzetta": "Testo originale, senza le modifiche successive: per il testo in vigore controllare gli atti di modifica.",
+                  "eurlex": "Testo originale dell'atto UE: fa fede la Gazzetta ufficiale dell'Unione europea; le versioni consolidate sono su EUR-Lex."
+                  }.get(f["tipo"], "Documento ufficiale.")
+        intestazione = f"# {f['titolo']}\n# Fonte: {fonte_txt}\n# {avviso}\n\n"
         path.write_text(intestazione + testo, encoding="utf-8")
         stato[chiave] = {"titolo": f["titolo"], "tema": f.get("tema", ""), "tipo": f["tipo"],
-                         "fonte": f.get("urn") or f.get("url"), **meta, "caratteri": len(testo),
+                         "fonte": f.get("urn") or f.get("url") or f.get("celex") or f"{f.get('data_gu')} {f.get('codice')}", **meta, "caratteri": len(testo),
                          "sha256": impronta, "aggiornato": str(OGGI), "controllato": str(OGGI)}
         if vecchio:
             righe_diverse = sum(1 for d in difflib.ndiff(vecchio.splitlines(), testo.splitlines())
